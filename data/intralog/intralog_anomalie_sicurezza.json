@@ -1,0 +1,322 @@
+[
+  {
+    "record_id": "EVENT-001",
+    "title": "Anomalie e sicurezza · EVENT-001",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "EVENT-001",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "EVENT-002",
+    "title": "Anomalie e sicurezza · EVENT-002",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "EVENT-002",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "EVENT-003",
+    "title": "Anomalie e sicurezza · EVENT-003",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "EVENT-003",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "EVENT-004",
+    "title": "Anomalie e sicurezza · EVENT-004",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "EVENT-004",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "EVENT-005",
+    "title": "Anomalie e sicurezza · EVENT-005",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "EVENT-005",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "EVENT-006",
+    "title": "Anomalie e sicurezza · EVENT-006",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "EVENT-006",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "EVENT-007",
+    "title": "Anomalie e sicurezza · EVENT-007",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "EVENT-007",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "EVENT-008",
+    "title": "Anomalie e sicurezza · EVENT-008",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "EVENT-008",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "EVENT-009",
+    "title": "Anomalie e sicurezza · EVENT-009",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "EVENT-009",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "EVENT-010",
+    "title": "Anomalie e sicurezza · EVENT-010",
+    "category": "anomalie-sicurezza",
+    "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "EVENT-010",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "severity": "warning",
+      "event_type": "obstacle_detected",
+      "acknowledged": true,
+      "downtime": {
+        "value": 0,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

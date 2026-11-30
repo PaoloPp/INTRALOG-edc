@@ -1,0 +1,412 @@
+[
+  {
+    "record_id": "PATH-001",
+    "title": "Topologia e percorsi · PATH-001",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "PATH-001",
+    "status": "available",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-001"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "PATH-002",
+    "title": "Topologia e percorsi · PATH-002",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "PATH-002",
+    "status": "available",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-002"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "PATH-003",
+    "title": "Topologia e percorsi · PATH-003",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "PATH-003",
+    "status": "available",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-003"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "PATH-004",
+    "title": "Topologia e percorsi · PATH-004",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "PATH-004",
+    "status": "available",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-004"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "PATH-005",
+    "title": "Topologia e percorsi · PATH-005",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "PATH-005",
+    "status": "available",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-005"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "PATH-006",
+    "title": "Topologia e percorsi · PATH-006",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "PATH-006",
+    "status": "available",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-006"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "PATH-007",
+    "title": "Topologia e percorsi · PATH-007",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "PATH-007",
+    "status": "available",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-007"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "PATH-008",
+    "title": "Topologia e percorsi · PATH-008",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "PATH-008",
+    "status": "available",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-008"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "PATH-009",
+    "title": "Topologia e percorsi · PATH-009",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "PATH-009",
+    "status": "available",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-009"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "PATH-010",
+    "title": "Topologia e percorsi · PATH-010",
+    "category": "topologia-percorsi",
+    "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "PATH-010",
+    "status": "available",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "length": {
+        "value": 42,
+        "unit": "m"
+      },
+      "width": {
+        "value": 2.4,
+        "unit": "m"
+      },
+      "speed_limit": {
+        "value": 1.5,
+        "unit": "m/s"
+      },
+      "bidirectional": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-010"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

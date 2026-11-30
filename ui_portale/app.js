@@ -191,7 +191,7 @@ function renderCatalog(s) {
     if(s.offer?.asset_id===asset.id)button.classList.add('is-selected');
     const label=el('strong','',asset.label);
     const subtitle=el('small','','Dataset JSON · offerta EDC disponibile');
-    const arrow=el('span','dataset-arrow','↗');arrow.setAttribute('aria-hidden','true');
+    const arrow=el('span','dataset-arrow','+');arrow.setAttribute('aria-hidden','true');
     button.append(label,subtitle,arrow);
     button.addEventListener('click',()=>call('offer',{asset_id:asset.id}));
     grid.appendChild(button);

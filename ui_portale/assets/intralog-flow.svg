@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" fill="none">
+<title>Magazzino connesso INTRALOG</title><desc>Illustrazione schematica di scaffali, robot mobili, unità di carico e flussi di dati in un magazzino. Non rappresenta un impianto reale.</desc>
+<defs>
+<linearGradient id="floor" x1="210" y1="210" x2="650" y2="590" gradientUnits="userSpaceOnUse"><stop stop-color="#16384c"/><stop offset="1" stop-color="#0b1b2d"/></linearGradient>
+<linearGradient id="rack" x1="0" y1="0" x2="120" y2="130"><stop stop-color="#254f66"/><stop offset="1" stop-color="#152d41"/></linearGradient>
+<linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78f1d3"/><stop offset="1" stop-color="#30bda4"/></linearGradient>
+<pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0v50" stroke="#376079" stroke-opacity=".22"/></pattern>
+<g id="box"><path d="m0 0 28-16 28 16-28 16L0 0Z" fill="#6999b4"/><path d="m0 0 28 16v31L0 31V0Z" fill="#426d89"/><path d="m28 16 28-16v31L28 47V16Z" fill="#2c506d"/><path d="m20-11 28 16v12" stroke="#a8d6e7" stroke-width="5"/></g>
+<g id="rack-unit"><path d="m0 0 110-64 79 46L79 46 0 0Z" fill="#2d536b"/><path d="M0 0v139l79 46V46L0 0Z" fill="url(#rack)"/><path d="m79 46 110-64v139L79 185V46Z" fill="#102438"/><path d="M0 0v145m79-99v145m110-209v145M0 47l79 46 110-64M0 93l79 46 110-64" stroke="#6398ac" stroke-width="5" stroke-linejoin="round"/><path d="m94 46 78-45v29L94 75V46Zm0 47 78-45v29l-78 45V93Zm0 47 78-45v28l-78 46v-29Z" fill="#317e86"/><path d="m120 31 24-14v29l-24 14V31Zm0 47 24-14v29l-24 14V78Zm0 47 24-14v28l-24 14v-28Z" fill="#4db6ae"/><path d="M15 24 62 51v24L15 48V24Zm0 47 47 27v24L15 95V71Zm0 47 47 27v24l-47-27v-24Z" fill="#29475b"/></g>
+<g id="agv"><ellipse cx="43" cy="39" rx="64" ry="30" fill="#030b13" opacity=".45"/><path d="m-12 0 58-34 63 36-58 35-63-37Z" fill="#80ecd5"/><path d="M-12 0v23l63 37V37L-12 0Z" fill="#258d82"/><path d="m51 37 58-35v23L51 60V37Z" fill="#17645f"/><path d="m0-1 45-26 51 29-45 27L0-1Z" fill="#38ac9e"/><path d="m16-1 30-17 33 19-29 17L16-1Z" fill="#b9f6e7"/><path d="m2 29 13 8m54 3 18-10" stroke="#99fbde" stroke-width="5" stroke-linecap="round"/><circle cx="12" cy="39" r="8" fill="#101c2b"/><circle cx="40" cy="55" r="8" fill="#101c2b"/><path d="m80 29 10-6" stroke="#d8fff4" stroke-width="5" stroke-linecap="round"/></g>
+</defs>
+<path d="m66 336 416-239 351 202-415 241L66 336Z" fill="url(#floor)" stroke="#2b5369" stroke-width="2"/>
+<path d="m66 336 352 204 415-241v25L418 565 66 361v-25Z" fill="#081724" stroke="#244459"/>
+<g opacity=".35" stroke="#397088"><path d="m118 366 415-239M170 396l415-239M222 426l415-239M274 456l415-239M326 486l415-239M378 516l415-239M118 306l352 204M170 276l352 204M222 246l352 204M274 216l352 204M326 186l352 204M378 156l352 204M430 126l352 204"/></g>
+<path d="m190 373 104-60 123 71 167-96 112 64-166 98" stroke="#3bd3b1" stroke-width="4" stroke-dasharray="9 8" stroke-linecap="round"/>
+<path d="m286 430 130-75 98 56 174-100" stroke="#7dbfee" stroke-width="2" stroke-dasharray="4 8"/>
+<use href="#rack-unit" x="220" y="207"/>
+<use href="#rack-unit" x="436" y="158"/>
+<use href="#box" x="666" y="285"/>
+<use href="#box" x="711" y="311"/>
+<use href="#box" x="665" y="249"/>
+<use href="#agv" x="340" y="382"/>
+<use href="#agv" x="531" y="443" transform="translate(78 74) scale(.85)"/>
+<g stroke="#7dbfee" stroke-width="2"><path d="M403 349v-65l99-58" stroke-dasharray="5 6"/><path d="M586 405v-79l-84-49" stroke-dasharray="5 6"/></g>
+<g transform="translate(447 65)"><path d="m0 40 55-32 55 32-55 32L0 40Z" fill="#214b5b" stroke="#60dabc"/><path d="m0 40 55 32v52L0 92V40Z" fill="#112f40" stroke="#397b83"/><path d="m55 72 55-32v52l-55 32V72Z" fill="#164c52" stroke="#397b83"/><path d="m28 40 27-16 27 16-27 16-27-16Z" fill="#71e8cb"/><path d="M18 64v17m12-10v17m43-10v17m12-24v17" stroke="#74e5cf" stroke-width="4"/></g>
+<g fill="#c4e3ec" font-family="system-ui,sans-serif" font-size="13" letter-spacing="2"><text x="500" y="42" text-anchor="middle">DATA SPACE</text><text x="136" y="456" transform="rotate(30 136 456)">MATERIAL FLOW</text></g>
+<g fill="#4eddbd" stroke="#9af4dd" stroke-width="2"><circle cx="191" cy="373" r="6"/><circle cx="696" cy="352" r="6"/><circle cx="530" cy="450" r="6"/></g>
+<path d="M772 190v-37h-50M117 172v-36h48M718 520h52v-36" stroke="#355a70" stroke-width="2"/>
+<g fill="#518ba4"><circle cx="117" cy="172" r="3"/><circle cx="772" cy="190" r="3"/><circle cx="718" cy="520" r="3"/></g>
+</svg>

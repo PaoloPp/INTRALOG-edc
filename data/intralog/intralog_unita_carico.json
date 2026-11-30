@@ -1,0 +1,342 @@
+[
+  {
+    "record_id": "UDC-001",
+    "title": "Unità di carico · UDC-001",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "UDC-001",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "UDC-002",
+    "title": "Unità di carico · UDC-002",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "UDC-002",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "UDC-003",
+    "title": "Unità di carico · UDC-003",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "UDC-003",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "UDC-004",
+    "title": "Unità di carico · UDC-004",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "UDC-004",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "UDC-005",
+    "title": "Unità di carico · UDC-005",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "UDC-005",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "UDC-006",
+    "title": "Unità di carico · UDC-006",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "UDC-006",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "UDC-007",
+    "title": "Unità di carico · UDC-007",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "UDC-007",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "UDC-008",
+    "title": "Unità di carico · UDC-008",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "UDC-008",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "UDC-009",
+    "title": "Unità di carico · UDC-009",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "UDC-009",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "UDC-010",
+    "title": "Unità di carico · UDC-010",
+    "category": "unita-carico",
+    "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "UDC-010",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "mass": {
+        "value": 320,
+        "unit": "kg"
+      },
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "container_type": "pallet"
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

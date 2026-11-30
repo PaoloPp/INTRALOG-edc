@@ -7,7 +7,7 @@ _ASSET_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*\Z")
 
 
 def leggi_asset(progetto: Path) -> dict[str, dict]:
-    """Legge e valida il manifest locale; non legge o pubblica i JSON delle opere."""
+    """Legge e valida il manifest locale; non legge o pubblica i JSON dei record logistici."""
     path = progetto / 'config/edc-assets.json'
     data = json.loads(path.read_text(encoding='utf-8'))
     if not isinstance(data, dict) or data.get('schema_version') != 1:

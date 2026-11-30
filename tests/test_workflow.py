@@ -10,13 +10,13 @@ from edc_client.trasferimento import prepara_richiesta as prepara_trasferimento,
 from edc_client.verifica import verifica, esegui as audit
 from edc_client.evidenze import nuova
 
-ASSET = 'rijksmuseum-sculture-10-opere-unificate'
-IDENTITA = 'museum_nl_01'
+ASSET = 'intralog-missioni-agv'
+IDENTITA = 'logistics_operator_01'
 DATA = b'{"objects":[{"id":"BK-NM-1229"}]}'
 
 
 def asset():
-    return {'asset_id': ASSET, 'filename': 'sculture.json',
+    return {'asset_id': ASSET, 'filename': 'intralog_missioni_agv.json',
             'size_bytes': len(DATA), 'sha256': hashlib.sha256(DATA).hexdigest()}
 
 
@@ -74,7 +74,7 @@ class EssenzialeWorkflowTests(unittest.TestCase):
 
     def test_negoziazione_identita_diversa_bloccata(self):
         with self.assertRaisesRegex(ValueError, 'Identità'):
-            prepara_trasferimento(negoziazione(), 'university_it_01', self.assets)
+            prepara_trasferimento(negoziazione(), 'research_partner_01', self.assets)
 
     def test_negoziazione_forged_asset_bloccato(self):
         altered = negoziazione()
@@ -136,10 +136,10 @@ class EssenzialeWorkflowTests(unittest.TestCase):
         dirname = hashlib.sha256(tp.encode()).hexdigest()
         folder = self.progetto / 'data/received/workflow' / dirname
         folder.mkdir(parents=True)
-        (folder/'sculture.json').write_bytes(raw)
+        (folder/'intralog_missioni_agv.json').write_bytes(raw)
         (folder/'transfer-receipt.properties').write_text('\n'.join([
             f'dataflow_id={tp}', f'agreement_id={agreement}', f'asset_id={ASSET}',
-            'filename=sculture.json', f'received_bytes={len(raw)}',
+            'filename=intralog_missioni_agv.json', f'received_bytes={len(raw)}',
             f'received_sha256={sha or hashlib.sha256(raw).hexdigest()}'])+'\n')
         return folder
 

@@ -1,0 +1,382 @@
+[
+  {
+    "record_id": "AMR-001",
+    "title": "Telemetria AMR · AMR-001",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "AMR-001",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AMR-002",
+    "title": "Telemetria AMR · AMR-002",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "AMR-002",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AMR-003",
+    "title": "Telemetria AMR · AMR-003",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "AMR-003",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AMR-004",
+    "title": "Telemetria AMR · AMR-004",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "AMR-004",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AMR-005",
+    "title": "Telemetria AMR · AMR-005",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "AMR-005",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AMR-006",
+    "title": "Telemetria AMR · AMR-006",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "AMR-006",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AMR-007",
+    "title": "Telemetria AMR · AMR-007",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "AMR-007",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AMR-008",
+    "title": "Telemetria AMR · AMR-008",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "AMR-008",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AMR-009",
+    "title": "Telemetria AMR · AMR-009",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "AMR-009",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AMR-010",
+    "title": "Telemetria AMR · AMR-010",
+    "category": "telemetria-amr",
+    "description": "Posizione, velocità e carica dei robot mobili autonomi. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "AMR-010",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "battery": {
+        "value": 82,
+        "unit": "%"
+      },
+      "speed": {
+        "value": 1.2,
+        "unit": "m/s"
+      },
+      "position": {
+        "x": 12.5,
+        "y": 8.0,
+        "unit": "m"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

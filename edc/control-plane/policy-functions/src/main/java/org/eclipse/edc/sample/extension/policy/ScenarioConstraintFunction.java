@@ -32,9 +32,9 @@ import java.util.Set;
 public class ScenarioConstraintFunction implements AtomicConstraintRuleFunction<Permission, ContractNegotiationPolicyContext> {
 
     public enum Requirement {
-        MUSEUM_ACCREDITATION,
-        CULTURAL_PROJECT,
-        HERITAGE_MANDATE
+        LOGISTICS_ACCREDITATION,
+        INTRALOGISTICS_PROJECT,
+        FACILITY_MANDATE
     }
 
     private final ScenarioAttestationRegistry registry;
@@ -66,12 +66,12 @@ public class ScenarioConstraintFunction implements AtomicConstraintRuleFunction<
 
         var today = LocalDate.now(ZoneOffset.UTC);
         var accepted = switch (requirement) {
-            case MUSEUM_ACCREDITATION -> "true".equals(expectedValue) &&
-                    registry.isAccreditedDutchMuseum(consumerId, today);
-            case CULTURAL_PROJECT -> allowedAssets.contains(expectedValue) &&
-                    registry.hasApprovedCulturalProject(consumerId, expectedValue, today);
-            case HERITAGE_MANDATE -> allowedAssets.contains(expectedValue) &&
-                    registry.hasActiveHeritageMandate(consumerId, expectedValue, today);
+            case LOGISTICS_ACCREDITATION -> "true".equals(expectedValue) &&
+                    registry.isAccreditedLogisticsOperator(consumerId, today);
+            case INTRALOGISTICS_PROJECT -> allowedAssets.contains(expectedValue) &&
+                    registry.hasApprovedIntralogisticsProject(consumerId, expectedValue, today);
+            case FACILITY_MANDATE -> allowedAssets.contains(expectedValue) &&
+                    registry.hasActiveFacilityMandate(consumerId, expectedValue, today);
         };
         monitor.info("Scenario A - " + requirement + " - consumer=" + consumerId + " - accepted=" + accepted);
         return accepted;

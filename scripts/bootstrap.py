@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bootstrap locale del progetto Rijksmuseum EDC essenziale.
+"""Bootstrap locale del progetto Intralog EDC essenziale.
 Registra un Data Plane condiviso e pubblica ciascun dataset con policy e contratto dedicati.
 """
 from __future__ import annotations
@@ -115,15 +115,15 @@ def ensure_resource(kind,entity,key):
 def asset_definition(entry):
     return {
       '@context':{'@vocab':VOCAB},'@type':'Asset','@id':entry['asset_id'],
-      'properties':{'name':'Rijksmuseum - '+entry['asset_id'], 'contenttype':'application/json',
-                    'description':'Dataset Rijksmuseum: 10 opere normalizzate a 25 campi'},
-      'dataAddress':{'type':'HttpData','baseUrl':'http://data-plane:8181/public/rijksmuseum/'+entry['asset_id']}
+      'properties':{'name':entry.get('label', entry['asset_id']), 'contenttype':'application/json',
+                    'description':entry.get('description', 'Dataset INTRALOG di informazioni intralogistiche')},
+      'dataAddress':{'type':'HttpData','baseUrl':'http://data-plane:8181/public/intralog/'+entry['asset_id']}
     }
 
 def open_catalog_policy():
     return {
-      '@context':[CONTEXT], '@type':'PolicyDefinition','@id':'policy-catalogo-rijk',
-      'policy':{'@id':str(uuid5(NAMESPACE_URL,'rijk-catalog-open')), '@type':'Set','permission':[{'action':'use'}],
+      '@context':[CONTEXT], '@type':'PolicyDefinition','@id':'policy-catalogo-intralog',
+      'policy':{'@id':str(uuid5(NAMESPACE_URL,'intralog-catalog-open')), '@type':'Set','permission':[{'action':'use'}],
                 'prohibition':[],'obligation':[]}
     }
 
@@ -132,12 +132,12 @@ def contract_policy(entry):
     return {
       '@context':[CONTEXT], '@type':'PolicyDefinition',
       '@id':'policy-scenario-a-'+asset,
-      'policy':{'@id':str(uuid5(NAMESPACE_URL,'rijk-'+asset)), '@type':'Set','permission':[{'action':'use','constraint':[
+      'policy':{'@id':str(uuid5(NAMESPACE_URL,'intralog-'+asset)), '@type':'Set','permission':[{'action':'use','constraint':[
          {'or':[
            {'and':[
-             {'leftOperand':'edc:museumAccreditationValid','operator':'eq','rightOperand':'true'},
-             {'leftOperand':'edc:culturalProjectAuthorizationValid','operator':'eq','rightOperand':asset}]},
-           {'leftOperand':'edc:heritageProtectionMandateValid','operator':'eq','rightOperand':asset}
+             {'leftOperand':'edc:logisticsOperatorAccreditationValid','operator':'eq','rightOperand':'true'},
+             {'leftOperand':'edc:intralogisticsProjectAuthorizationValid','operator':'eq','rightOperand':asset}]},
+           {'leftOperand':'edc:facilitySupervisionMandateValid','operator':'eq','rightOperand':asset}
          ]}
       ]}], 'prohibition':[],'obligation':[]}
     }
@@ -146,7 +146,7 @@ def contract_definition(entry):
     asset=entry['asset_id']
     return {
       '@context':[CONTEXT],'@type':'ContractDefinition','@id':'contract-scenario-a-'+asset,
-      'accessPolicyId':'policy-catalogo-rijk',
+      'accessPolicyId':'policy-catalogo-intralog',
       'contractPolicyId':'policy-scenario-a-'+asset,
       'assetsSelector':[{'@type':'Criterion','operandLeft':VOCAB+'id',
                          'operator':'=','operandRight':asset}]
@@ -161,13 +161,13 @@ def main():
     await_management(P,kp);await_management(C,kc);await_dataplane()
     # Uno stesso servizio Java riceve i segnali da due Control Plane distinti.
     register_cp('data-plane','provider','http://provider:19196/signaling',
-                'rijksmuseum-provider-dataplane',os.environ['DATA_PLANE_OAUTH_CLIENT_SECRET'])
+                'intralog-provider-dataplane',os.environ['DATA_PLANE_OAUTH_CLIENT_SECRET'])
     register_cp('data-plane','consumer','http://consumer:29196/signaling',
-                'rijksmuseum-consumer-dataplane',os.environ['CONSUMER_DATA_PLANE_OAUTH_CLIENT_SECRET'])
-    register_dataplane(P,kp,'rijksmuseum-shared-dataplane',
+                'intralog-consumer-dataplane',os.environ['CONSUMER_DATA_PLANE_OAUTH_CLIENT_SECRET'])
+    register_dataplane(P,kp,'intralog-shared-dataplane',
                        'http://data-plane:8181/api/v1/dataflows',
                        'provider',os.environ['PROVIDER_OAUTH_CLIENT_SECRET'])
-    register_dataplane(C,kc,'rijksmuseum-shared-dataplane',
+    register_dataplane(C,kc,'intralog-shared-dataplane',
                        'http://data-plane:8181/api/v1/dataflows',
                        'consumer',os.environ['CONSUMER_OAUTH_CLIENT_SECRET'])
     ensure_resource('policydefinitions',open_catalog_policy(),kp)

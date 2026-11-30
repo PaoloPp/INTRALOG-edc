@@ -14,8 +14,8 @@ Dalla radice della repository:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r pipeline/04_validazione/requirements.txt
-python -m unittest discover -s pipeline/04_validazione/offline_tests -v
+python -m pip install -r pipeline/legacy_museum/04_validazione/requirements.txt
+python -m unittest discover -s pipeline/legacy_museum/04_validazione/offline_tests -v
 ```
 
 L'esecuzione verifica il codice reale in `src/` per il percorso integrato:

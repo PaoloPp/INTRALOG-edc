@@ -1,0 +1,342 @@
+[
+  {
+    "record_id": "ORDER-001",
+    "title": "Ordini di produzione · ORDER-001",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "ORDER-001",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "ORDER-002",
+    "title": "Ordini di produzione · ORDER-002",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "ORDER-002",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "ORDER-003",
+    "title": "Ordini di produzione · ORDER-003",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "ORDER-003",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "ORDER-004",
+    "title": "Ordini di produzione · ORDER-004",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "ORDER-004",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "ORDER-005",
+    "title": "Ordini di produzione · ORDER-005",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "ORDER-005",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "ORDER-006",
+    "title": "Ordini di produzione · ORDER-006",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "ORDER-006",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "ORDER-007",
+    "title": "Ordini di produzione · ORDER-007",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "ORDER-007",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "ORDER-008",
+    "title": "Ordini di produzione · ORDER-008",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "ORDER-008",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "ORDER-009",
+    "title": "Ordini di produzione · ORDER-009",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "ORDER-009",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "ORDER-010",
+    "title": "Ordini di produzione · ORDER-010",
+    "category": "ordini-produzione",
+    "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "ORDER-010",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "MES",
+    "measurements": {
+      "planned": {
+        "value": 480,
+        "unit": "pieces"
+      },
+      "completed": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "priority": 2
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

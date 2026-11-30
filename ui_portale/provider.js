@@ -46,7 +46,7 @@ function showAsset(id) {
   if (!gallery.hidden) gallery.href = '/provider/gallery/' + encodeURIComponent(a.id);
   byId('providerGalleryHint').textContent = gallery.hidden ?
     'JSON originale non individuato con certezza. Vedi README per la mappatura locale opzionale.' :
-    'Apri la galleria approvata, leggendo il JSON originale del Provider (nessuna negoziazione).';
+    'Esplora i record del JSON locale del Provider.';
   byId('providerDatasetGrid').querySelectorAll('button').forEach(button =>
     button.classList.toggle('is-selected', button.dataset.assetId === id));
 }
@@ -128,7 +128,7 @@ function renderPolicies(data) {
     };
     const isScenarioA = typeof c.contract_policy === 'string' &&
       c.contract_policy.startsWith('policy-scenario-a-') && policyIds.has(c.contract_policy);
-    addFact('Condizioni contrattuali', isScenarioA ? 'Scenario A · policy associata' :
+    addFact('Condizioni contrattuali', isScenarioA ? 'INTRALOG · policy associata' :
       c.contract_policy ? 'Policy associata (vedi dettagli)' : 'Non disponibile');
     addFact('Dataset selezionati', match.length === 1 ? '1 dataset' :
       match.length > 1 ? String(match.length) + ' dataset' : 'Non determinabile');
@@ -142,7 +142,7 @@ function renderPolicies(data) {
   }
   if (!contracts.length) append(grid, 'p', 'provider-note', 'Nessuna Contract Definition restituita dalle API.');
   // Gli eventuali riferimenti non risolti sono evidenziati solo quando presenti.
-  // Non esponiamo una sezione diagnostica permanente nella vista per la tesi.
+  // Non esponiamo una sezione diagnostica permanente nella vista del portale.
   const used = new Set(contracts.flatMap(c => [c.access_policy, c.contract_policy]).filter(Boolean));
   const orphanIds = [...policyIds].filter(id => !used.has(id));
   if (orphanIds.length) append(shared, 'p', 'provider-note',
@@ -427,7 +427,7 @@ function renderProvider(data) {
     button.appendChild(node('strong', '', item.name));
     button.appendChild(node('small', '', item.registered === true ? 'Registrato' :
       item.registered === false ? 'Non registrato' : 'Registrazione non verificata'));
-    button.appendChild(node('span', 'dataset-arrow', '↗'));
+    button.appendChild(node('span', 'dataset-arrow', '+'));
     button.addEventListener('click', () => showAsset(item.id));
     grid.appendChild(button);
   }

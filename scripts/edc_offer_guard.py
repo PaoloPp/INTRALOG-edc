@@ -22,7 +22,7 @@ def should_register_contract(root: Path, asset_id: str) -> bool:
     - Archivio revoked valido: NON ripubblicare
     - Archivio prepared/incerto, alterato o con link: STOP, mai ripubblicare
     """
-    if not re.fullmatch(r'rijksmuseum-[a-z0-9-]{1,150}', asset_id):
+    if not re.fullmatch(r'intralog-[a-z0-9-]{1,150}', asset_id):
         raise RevocationGuardError('Asset ID non valido: bootstrap bloccato')
     folder = Path(root) / 'ui_portale' / '.provider-offer-archives'
     if folder.is_symlink() or (folder.exists() and not folder.is_dir()):
@@ -50,7 +50,7 @@ def should_register_contract(root: Path, asset_id: str) -> bool:
             and selector[0].get('edc:operandLeft') == 'id'
             and selector[0].get('edc:operator') == '='
             and payload.get('@id') == record['definition_id']
-            and payload.get('edc:accessPolicyId') == 'policy-catalogo-rijk'
+            and payload.get('edc:accessPolicyId') == 'policy-catalogo-intralog'
             and payload.get('edc:contractPolicyId') == 'policy-scenario-a-' + asset_id
         )
     except (OSError, KeyError, TypeError, ValueError, AttributeError) as exc:

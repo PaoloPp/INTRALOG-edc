@@ -59,7 +59,7 @@ def verifica_ricezione(transfer_id, nome_file):
         transfer_id.encode("utf-8")
     ).hexdigest()
 
-    sorgente = ROOT / "data/rijksmuseum" / nome_file
+    sorgente = ROOT / "data/intralog" / nome_file
 
     cartelle = [
         ROOT / "data/received/workflow" / impronta_id,
@@ -115,7 +115,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--asset",
-        help="Identificativo della collezione da collaudare"
+        help="Identificativo del dataset da collaudare"
     )
     parser.add_argument(
         "--solo-catalogo",
@@ -158,7 +158,7 @@ def main():
 
     nome_file = Path(selezione[0]["filename"]).name
 
-    if not (ROOT / "data/rijksmuseum" / nome_file).is_file():
+    if not (ROOT / "data/intralog" / nome_file).is_file():
         raise RuntimeError("JSON sorgente non trovato")
 
     print("Consumer configurato:", identita)
@@ -195,13 +195,13 @@ def main():
 
     if selezionato is None:
         raise RuntimeError(
-            "La collezione Sculture non compare nel catalogo EDC"
+            "Il dataset richiesto non compare nel catalogo EDC"
         )
 
     offerte = lista(campo(selezionato, "hasPolicy"))
     if not offerte:
         raise RuntimeError(
-            "Collezione trovata, ma senza offerte contrattuali"
+            "Dataset trovato, ma senza offerte contrattuali"
         )
 
     offerta = offerte[0]

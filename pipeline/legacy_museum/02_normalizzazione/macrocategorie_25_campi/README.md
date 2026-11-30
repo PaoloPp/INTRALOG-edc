@@ -34,7 +34,7 @@ Il CSV non è incluso nella repository GitHub.
 
 Dalla radice della repository:
 
-python3 pipeline/02_normalizzazione/macrocategorie_25_campi/esegui_tutte_14_macrocategorie.py \
+python3 pipeline/legacy_museum/02_normalizzazione/macrocategorie_25_campi/esegui_tutte_14_macrocategorie.py \
   --input data/rijksmuseum_completo.csv \
   --output-dir data/normalizzati_25_campi \
   --limit 10

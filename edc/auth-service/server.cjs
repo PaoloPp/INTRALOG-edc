@@ -11,7 +11,7 @@ const publicKey = crypto.createPublicKey(
   fs.readFileSync('/keys/jwt-public.pem')
 );
 
-const kid = 'rijksmuseum-rsa-1';
+const kid = 'intralog-rsa-1';
 const jwk = publicKey.export({ format: 'jwk' });
 
 const jwks = {
@@ -28,12 +28,12 @@ const jwks = {
 const clients = new Map([
   ['provider', process.env.PROVIDER_OAUTH_CLIENT_SECRET],
   [
-    'rijksmuseum-provider-dataplane',
+    'intralog-provider-dataplane',
     process.env.DATA_PLANE_OAUTH_CLIENT_SECRET
   ],
   ['consumer', process.env.CONSUMER_OAUTH_CLIENT_SECRET],
   [
-    'rijksmuseum-consumer-dataplane',
+    'intralog-consumer-dataplane',
     process.env.CONSUMER_DATA_PLANE_OAUTH_CLIENT_SECRET
   ]
 ]);
@@ -75,7 +75,7 @@ function issueToken(subject) {
   const payload = {
     iss: 'http://auth-service:8080',
     sub: subject,
-    aud: 'rijksmuseum-data-plane-signaling',
+    aud: 'intralog-data-plane-signaling',
     iat: now,
     nbf: now,
     exp: now + 300,
@@ -168,5 +168,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(8080, '0.0.0.0', () => {
-  console.log('Rijksmuseum auth-service avviato sulla porta 8080');
+  console.log('Intralog auth-service avviato sulla porta 8080');
 });

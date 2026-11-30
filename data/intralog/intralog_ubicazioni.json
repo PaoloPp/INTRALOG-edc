@@ -1,0 +1,342 @@
+[
+  {
+    "record_id": "LOC-001",
+    "title": "Ubicazioni e capacità · LOC-001",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "LOC-001",
+    "status": "available",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "LOC-002",
+    "title": "Ubicazioni e capacità · LOC-002",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "LOC-002",
+    "status": "available",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "LOC-003",
+    "title": "Ubicazioni e capacità · LOC-003",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "LOC-003",
+    "status": "available",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "LOC-004",
+    "title": "Ubicazioni e capacità · LOC-004",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "LOC-004",
+    "status": "available",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "LOC-005",
+    "title": "Ubicazioni e capacità · LOC-005",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "LOC-005",
+    "status": "available",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "LOC-006",
+    "title": "Ubicazioni e capacità · LOC-006",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "LOC-006",
+    "status": "available",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "LOC-007",
+    "title": "Ubicazioni e capacità · LOC-007",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "LOC-007",
+    "status": "available",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "LOC-008",
+    "title": "Ubicazioni e capacità · LOC-008",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "LOC-008",
+    "status": "available",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "LOC-009",
+    "title": "Ubicazioni e capacità · LOC-009",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "LOC-009",
+    "status": "available",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "LOC-010",
+    "title": "Ubicazioni e capacità · LOC-010",
+    "category": "ubicazioni",
+    "description": "Zone, posti di stoccaggio e capacità disponibile. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "LOC-010",
+    "status": "available",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "capacity": {
+        "value": 12,
+        "unit": "pallets"
+      },
+      "occupied": {
+        "value": 8,
+        "unit": "pallets"
+      },
+      "accessible": true
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

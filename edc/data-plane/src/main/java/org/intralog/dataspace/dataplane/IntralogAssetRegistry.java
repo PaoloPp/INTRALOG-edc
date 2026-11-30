@@ -1,4 +1,4 @@
-package org.rijksmuseum.dataspace.dataplane;
+package org.intralog.dataspace.dataplane;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -8,7 +8,7 @@ import java.util.Map;
 import java.util.Properties;
 import java.util.regex.Pattern;
 
-public final class RijksmuseumAssetRegistry {
+public final class IntralogAssetRegistry {
 
     private static final String PREFIX = "asset.";
 
@@ -22,7 +22,7 @@ public final class RijksmuseumAssetRegistry {
 
     private final Map<String, String> assets;
 
-    public RijksmuseumAssetRegistry(Path configPath)
+    public IntralogAssetRegistry(Path configPath)
             throws IOException {
 
         if (!Files.isRegularFile(configPath)
@@ -93,7 +93,7 @@ public final class RijksmuseumAssetRegistry {
     /** Percorso file locale, da un mount Docker in sola lettura. */
     public Path fileFor(String assetId) {
         return Path.of(System.getenv().getOrDefault(
-                "RIJKSMUSEUM_DATA_DIR", "/data/rijksmuseum"
+                "INTRALOG_DATA_DIR", "/data/intralog"
         )).resolve(filenameFor(assetId));
     }
 

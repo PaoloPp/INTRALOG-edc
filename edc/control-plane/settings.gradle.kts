@@ -6,5 +6,5 @@ dependencyResolutionManagement {
     repositories { mavenCentral(); mavenLocal() }
 }
 
-rootProject.name = "rijksmuseum-control-plane"
+rootProject.name = "intralog-control-plane"
 include(":provider", ":consumer", ":policy-functions")

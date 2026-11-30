@@ -1,0 +1,372 @@
+[
+  {
+    "record_id": "SKU-001",
+    "title": "Giacenze di magazzino · SKU-001",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "SKU-001",
+    "status": "available",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "SKU-002",
+    "title": "Giacenze di magazzino · SKU-002",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "SKU-002",
+    "status": "available",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "SKU-003",
+    "title": "Giacenze di magazzino · SKU-003",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "SKU-003",
+    "status": "available",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "SKU-004",
+    "title": "Giacenze di magazzino · SKU-004",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "SKU-004",
+    "status": "available",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "SKU-005",
+    "title": "Giacenze di magazzino · SKU-005",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "SKU-005",
+    "status": "available",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "SKU-006",
+    "title": "Giacenze di magazzino · SKU-006",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "SKU-006",
+    "status": "available",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "SKU-007",
+    "title": "Giacenze di magazzino · SKU-007",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "SKU-007",
+    "status": "available",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "SKU-008",
+    "title": "Giacenze di magazzino · SKU-008",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "SKU-008",
+    "status": "available",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "SKU-009",
+    "title": "Giacenze di magazzino · SKU-009",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "SKU-009",
+    "status": "available",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "SKU-010",
+    "title": "Giacenze di magazzino · SKU-010",
+    "category": "giacenze",
+    "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "SKU-010",
+    "status": "available",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "available": {
+        "value": 240,
+        "unit": "pieces"
+      },
+      "reserved": {
+        "value": 60,
+        "unit": "pieces"
+      },
+      "reorder_point": {
+        "value": 80,
+        "unit": "pieces"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

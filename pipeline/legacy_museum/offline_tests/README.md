@@ -9,8 +9,8 @@ Dalla radice della repository, usando Python 3.10+:
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r pipeline/offline_tests/requirements.txt
-python -m unittest discover -s pipeline/offline_tests -v
+python -m pip install -r pipeline/legacy_museum/offline_tests/requirements.txt
+python -m unittest discover -s pipeline/legacy_museum/offline_tests -v
 ```
 
 La suite verifica: generazione CSV da piccoli chunk N-Triples compressi (Fase 01); normalizzazione e classificazione in due macrocategorie con mappatura **fittizia** creata in una cartella temporanea (Fase 02); profiling descrittivo (Fase 03); produzione di schede per 14 arricchimenti fittizi e hash di un JSON sintetico (Fase 07); derivazione di offerte ODRL e bozze di contratti per 14 categorie e tabella di verità `(R1 AND R2) OR R3` (Fase 09).
@@ -22,6 +22,6 @@ La suite crea le specifiche minime `input_fase8` solo per testare la generazione
 Si consiglia di eseguire separatamente anche la suite offline della Fase 04:
 
 ```sh
-python -m pip install -r pipeline/04_validazione/requirements.txt
-python -m unittest discover -s pipeline/04_validazione/offline_tests -v
+python -m pip install -r pipeline/legacy_museum/04_validazione/requirements.txt
+python -m unittest discover -s pipeline/legacy_museum/04_validazione/offline_tests -v
 ```

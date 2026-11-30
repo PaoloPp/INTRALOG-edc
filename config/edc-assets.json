@@ -2,102 +2,158 @@
   "schema_version": 1,
   "assets": [
     {
-      "asset_id": "rijksmuseum-armi-oggetti-militari-10-opere-unificate",
-      "filename": "rijksmuseum_armi_oggetti_militari_10_opere_unificate.json",
+      "asset_id": "intralog-missioni-agv",
+      "label": "Missioni AGV",
+      "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Dati sintetici dimostrativi.",
+      "filename": "intralog_missioni_agv.json",
       "media_type": "application/json",
-      "size_bytes": 20492,
-      "sha256": "913e4b25c893ee182a49eadb8e94389b214063a295adc01735e1e4406e91e698"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 10363,
+      "sha256": "b48fbb5ab5b668f8c12dba269c0eed22e8da8660daa6026ec9ace2e33afa0f29"
     },
     {
-      "asset_id": "rijksmuseum-ceramiche-porcellane-10-opere-unificate",
-      "filename": "rijksmuseum_ceramiche_porcellane_10_opere_unificate.json",
+      "asset_id": "intralog-telemetria-amr",
+      "label": "Telemetria AMR",
+      "description": "Posizione, velocità e carica dei robot mobili autonomi. Dati sintetici dimostrativi.",
+      "filename": "intralog_telemetria_amr.json",
       "media_type": "application/json",
-      "size_bytes": 19679,
-      "sha256": "6430a657167c7146bcdc4fd146e32c8dea2cf845ec10c304ff234900a9bae571"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9653,
+      "sha256": "a7f78fbdd52e77f3515a3e5a7c4160911d7723b8a8ae3d7868c05643c2b3ce1d"
     },
     {
-      "asset_id": "rijksmuseum-dipinti-e-pitture-10-opere-unificate",
-      "filename": "rijksmuseum_dipinti_e_pitture_10_opere_unificate.json",
+      "asset_id": "intralog-unita-carico",
+      "label": "Unità di carico",
+      "description": "Identificazione e tracciabilità di pallet, contenitori e carichi. Dati sintetici dimostrativi.",
+      "filename": "intralog_unita_carico.json",
       "media_type": "application/json",
-      "size_bytes": 20270,
-      "sha256": "9afd1a0d46951fd22b05176adc1bed24bed0cb684e5c3e5f58e15d4b7ccd2b11"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9173,
+      "sha256": "0dcb3bdf40c10e99890235e5de5f5a6af89edb17d4b26b4f32df72e4c70a84ff"
     },
     {
-      "asset_id": "rijksmuseum-fotografie-10-opere-unificate",
-      "filename": "rijksmuseum_fotografie_10_opere_unificate.json",
+      "asset_id": "intralog-giacenze",
+      "label": "Giacenze di magazzino",
+      "description": "Disponibilità, riserve e soglie delle scorte per ubicazione. Dati sintetici dimostrativi.",
+      "filename": "intralog_giacenze.json",
       "media_type": "application/json",
-      "size_bytes": 20805,
-      "sha256": "556fa75fd31c7248a3b6202c6f832987701e565fbe0b75b8bd52ee4cee6738b7"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9693,
+      "sha256": "b830d95a16361cbee9c136697224500437b0b6ff358fd412385c0733e1865f3b"
     },
     {
-      "asset_id": "rijksmuseum-gioielli-accessori-10-opere-unificate",
-      "filename": "rijksmuseum_gioielli_accessori_10_opere_unificate.json",
+      "asset_id": "intralog-ubicazioni",
+      "label": "Ubicazioni e capacità",
+      "description": "Zone, posti di stoccaggio e capacità disponibile. Dati sintetici dimostrativi.",
+      "filename": "intralog_ubicazioni.json",
       "media_type": "application/json",
-      "size_bytes": 21542,
-      "sha256": "43457dce59c8427b4d6423f602136f5cf7495c8c4dd9db2349a06570fdcf95b2"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9063,
+      "sha256": "0d9e93fd146eb3c6f91820d41e6beab3caa2f2027f0088f380c13959fd597b67"
     },
     {
-      "asset_id": "rijksmuseum-libri-documenti-10-opere-unificate",
-      "filename": "rijksmuseum_libri_documenti_10_opere_unificate.json",
+      "asset_id": "intralog-movimenti-materiali",
+      "label": "Movimenti materiali",
+      "description": "Eventi di prelievo, deposito e movimentazione interna. Dati sintetici dimostrativi.",
+      "filename": "intralog_movimenti_materiali.json",
       "media_type": "application/json",
-      "size_bytes": 23928,
-      "sha256": "34fb7434ad21425e2291871f697bdf740fa7bcd401519e8a4e07d16d60196ea5"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9823,
+      "sha256": "5f35e5b00d509cf17191bf969d845694a4d896bc918e30df97b5a8e2510f6e84"
     },
     {
-      "asset_id": "rijksmuseum-mobili-arredi-10-opere-unificate",
-      "filename": "rijksmuseum_mobili_arredi_10_opere_unificate.json",
+      "asset_id": "intralog-ordini-produzione",
+      "label": "Ordini di produzione",
+      "description": "Fabbisogni e avanzamento degli ordini che alimentano la logistica di reparto. Dati sintetici dimostrativi.",
+      "filename": "intralog_ordini_produzione.json",
       "media_type": "application/json",
-      "size_bytes": 22617,
-      "sha256": "b23bda383e2fbdcc600dd46b78b8146df914e1f8e03403aa0ff87079f1548bbc"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9393,
+      "sha256": "2ae8cfe1cd242415a5f4c9d956f08d78b0eb3d1d3e837f0f1886ad3e10a5d9be"
     },
     {
-      "asset_id": "rijksmuseum-modelli-manufatti-tecnici-10-opere-unificate",
-      "filename": "rijksmuseum_modelli_manufatti_tecnici_10_opere_unificate.json",
+      "asset_id": "intralog-rifornimenti-linea",
+      "label": "Rifornimenti di linea",
+      "description": "Richieste di materiale e consegne alle postazioni produttive. Dati sintetici dimostrativi.",
+      "filename": "intralog_rifornimenti_linea.json",
       "media_type": "application/json",
-      "size_bytes": 20284,
-      "sha256": "e4f8cf7d2845624167f7e39e44a96cdff9af40f8b1c206c19d939a2fa7bf9a27"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 10453,
+      "sha256": "0fe1d94151b1dad00db42bdfc3a145aa3aa66471e9f3fb8933eade5b4b77812c"
     },
     {
-      "asset_id": "rijksmuseum-monete-medaglie-10-opere-unificate",
-      "filename": "rijksmuseum_monete_medaglie_10_opere_unificate.json",
+      "asset_id": "intralog-stato-risorse",
+      "label": "Stato delle risorse",
+      "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Dati sintetici dimostrativi.",
+      "filename": "intralog_stato_risorse.json",
       "media_type": "application/json",
-      "size_bytes": 23385,
-      "sha256": "4bcf92da23ae54c1f854d52479dd68a8200552ea9ed7cbb0830f50818b2223ef"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9513,
+      "sha256": "6444c21b67be0f6a7347a3bd8d1550df276d6b67e4b80518b25ce2879deec2ae"
     },
     {
-      "asset_id": "rijksmuseum-oggetti-vetro-10-opere-unificate",
-      "filename": "rijksmuseum_oggetti_vetro_10_opere_unificate.json",
+      "asset_id": "intralog-manutenzione",
+      "label": "Manutenzione",
+      "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Dati sintetici dimostrativi.",
+      "filename": "intralog_manutenzione.json",
       "media_type": "application/json",
-      "size_bytes": 21360,
-      "sha256": "e1f5dd46bb9ff40874bcaac333bc0e53c4814c199d190d4dcf05f3563cffd86a"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9263,
+      "sha256": "13f7a9793a6ab8972544a8feeb1be8b210a18e6a75ee5807dcb30486cfd0254b"
     },
     {
-      "asset_id": "rijksmuseum-sculture-10-opere-unificate",
-      "filename": "rijksmuseum_sculture_10_opere_unificate.json",
+      "asset_id": "intralog-anomalie-sicurezza",
+      "label": "Anomalie e sicurezza",
+      "description": "Eventi anomali, ostacoli e segnalazioni operative degli impianti. Dati sintetici dimostrativi.",
+      "filename": "intralog_anomalie_sicurezza.json",
       "media_type": "application/json",
-      "size_bytes": 21475,
-      "sha256": "6b1e7cd25bb7cdaabe578155b5a02a61488dc2ca719c556ee0cd8aa55cae50ae"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9243,
+      "sha256": "f7053af7437097c2d1cd4ce8047450b838d93351fb96cb15c52ad2b4328fd7fc"
     },
     {
-      "asset_id": "rijksmuseum-stampe-10-opere-unificate",
-      "filename": "rijksmuseum_stampe_10_opere_unificate.json",
+      "asset_id": "intralog-consumi-energetici",
+      "label": "Consumi energetici",
+      "description": "Misure energetiche delle risorse e dei processi intralogistici. Dati sintetici dimostrativi.",
+      "filename": "intralog_consumi_energetici.json",
       "media_type": "application/json",
-      "size_bytes": 20722,
-      "sha256": "7d5d57f182bc46d71d4ecb0b5e18c22f49fc9d6813408e1c0418fa6d4a4667c5"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9753,
+      "sha256": "d6a93aab8b7cb7a5a7cfdb24cad3356c394d33bec545bdfb91bbb8eb8ffb9caf"
     },
     {
-      "asset_id": "rijksmuseum-strumenti-scientifici-musicali-10-opere-unificate",
-      "filename": "rijksmuseum_strumenti_scientifici_musicali_10_opere_unificate.json",
+      "asset_id": "intralog-kpi-operativi",
+      "label": "KPI operativi",
+      "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Dati sintetici dimostrativi.",
+      "filename": "intralog_kpi_operativi.json",
       "media_type": "application/json",
-      "size_bytes": 22043,
-      "sha256": "5146e74018ce1596eaea69ead9282a0ddc537d8fd6d2543a5ba04f36569184dd"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 9853,
+      "sha256": "90563cc1948073925f416de34f7e536a09d0dde9e169fedc2febb5c5d856db73"
     },
     {
-      "asset_id": "rijksmuseum-tessuti-abbigliamento-10-opere-unificate",
-      "filename": "rijksmuseum_tessuti_abbigliamento_10_opere_unificate.json",
+      "asset_id": "intralog-topologia-percorsi",
+      "label": "Topologia e percorsi",
+      "description": "Collegamenti tra aree, distanze e disponibilità dei percorsi interni. Dati sintetici dimostrativi.",
+      "filename": "intralog_topologia_percorsi.json",
       "media_type": "application/json",
-      "size_bytes": 21054,
-      "sha256": "09ca3a59f04fc653073488f4877c2528ec5900318cdce6c150c9634a11b20b56"
+      "record_count": 10,
+      "synthetic": true,
+      "size_bytes": 10743,
+      "sha256": "2acb16e9b85f5c3a89a83fe6eab50cf622703207481933d964dbdc8ab81de767"
     }
   ]
 }

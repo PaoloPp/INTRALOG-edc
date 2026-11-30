@@ -1,0 +1,342 @@
+[
+  {
+    "record_id": "MAINT-001",
+    "title": "Manutenzione · MAINT-001",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "MAINT-001",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MAINT-002",
+    "title": "Manutenzione · MAINT-002",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "MAINT-002",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MAINT-003",
+    "title": "Manutenzione · MAINT-003",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "MAINT-003",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MAINT-004",
+    "title": "Manutenzione · MAINT-004",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "MAINT-004",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MAINT-005",
+    "title": "Manutenzione · MAINT-005",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "MAINT-005",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MAINT-006",
+    "title": "Manutenzione · MAINT-006",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "MAINT-006",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MAINT-007",
+    "title": "Manutenzione · MAINT-007",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "MAINT-007",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MAINT-008",
+    "title": "Manutenzione · MAINT-008",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "MAINT-008",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MAINT-009",
+    "title": "Manutenzione · MAINT-009",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "MAINT-009",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MAINT-010",
+    "title": "Manutenzione · MAINT-010",
+    "category": "manutenzione",
+    "description": "Interventi, scadenze e indicatori di salute delle risorse logistiche. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "MAINT-010",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "CMMS",
+    "measurements": {
+      "type": "preventive",
+      "remaining_hours": {
+        "value": 80,
+        "unit": "h"
+      },
+      "vibration": {
+        "value": 1.8,
+        "unit": "mm/s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

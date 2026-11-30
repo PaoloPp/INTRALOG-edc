@@ -17,19 +17,19 @@ class DiscoveryTests(unittest.TestCase):
         (self.root/'config').mkdir()
         (self.root/'edc/consumer').mkdir(parents=True)
         (self.root/'config/edc-assets.json').write_text(json.dumps({'schema_version': 1, 'assets': [
-            {'asset_id': 'rijksmuseum-sculture-10-opere-unificate', 'filename': 'sculture.json',
+            {'asset_id': 'intralog-missioni-agv', 'filename': 'intralog_missioni_agv.json',
              'size_bytes': 25, 'sha256': 'a'*64}]}))
-        (self.root/'edc/consumer/config.properties').write_text('web.http.management.auth.key=segreta\nedc.participant.id=museum_nl_01\n')
+        (self.root/'edc/consumer/config.properties').write_text('web.http.management.auth.key=segreta\nedc.participant.id=logistics_operator_01\n')
 
     def test_registro(self):
         entries = leggi_asset(self.root)
         self.assertEqual(len(entries), 1)
 
     def test_catalogo_lista(self):
-        cat = {'dataset': [{'@id': 'rijksmuseum-sculture-10-opere-unificate',
+        cat = {'dataset': [{'@id': 'intralog-missioni-agv',
                             'hasPolicy': [{'@id': 'offerta-123'}]}]}
         offers = estrai_offerte(cat)
-        self.assertEqual(offerte := offers['rijksmuseum-sculture-10-opere-unificate'], ['offerta-123'])
+        self.assertEqual(offerte := offers['intralog-missioni-agv'], ['offerta-123'])
         self.assertEqual(confronta(leggi_asset(self.root), offers)[0]['numero_offerte'], 1)
 
     def test_catalogo_oggetto(self):

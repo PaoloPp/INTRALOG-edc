@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:intralog:record:1",
+  "title": "INTRALOG operational record",
+  "description": "Schema proposto per il prototipo; non uno standard approvato del progetto. Misure con unità e strutture annidate sono preservate.",
+  "type": "object",
+  "required": [
+    "record_id",
+    "title",
+    "category",
+    "description",
+    "site_id",
+    "area_id",
+    "resource_id",
+    "status",
+    "observed_at",
+    "source_system",
+    "measurements",
+    "origin",
+    "destination",
+    "related_record_ids",
+    "data_quality",
+    "synthetic"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "site_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "area_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resource_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "measurements": {
+      "type": "object"
+    },
+    "origin": {
+      "type": "object"
+    },
+    "destination": {
+      "type": "object"
+    },
+    "data_quality": {
+      "type": "object"
+    },
+    "related_record_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "synthetic": {
+      "type": "boolean",
+      "description": "true per dati dimostrativi, false per dati di provenienza operativa verificata."
+    }
+  },
+  "additionalProperties": true
+}

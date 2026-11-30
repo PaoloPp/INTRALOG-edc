@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Portale locale Rijksmuseum: facciata per i comandi EDC esistenti nella SOLA copia.
+"""Portale locale INTRALOG: interfaccia per i workflow EDC.
 
-Nessuna chiave EDC raggiunge il browser. Nessuna richiesta legge i dataset sorgente.
+Nessuna chiave EDC raggiunge il browser. Il Consumer legge soltanto dataset trasferiti e verificati. Il Provider autenticato consulta le proprie sorgenti.
 """
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ from provider_offers_admin import (OfferError, list_offers, prepare as prepare_o
 
 APP = Path(__file__).resolve().parent
 ROOT = APP.parent.resolve()
-PROJECT = 'rijksmuseum-edc-interfaccia'
+PROJECT = 'intralog-edc'
 PORT_DEFAULT = 45300
 TOKEN = secrets.token_urlsafe(32)
 LOCK = threading.RLock()
@@ -33,70 +33,37 @@ OFFER_LOCK = threading.RLock()
 PROVIDER_SESSIONS = {}
 PROVIDER_SESSION_TTL = 1800
 
-LABELS = {
-    'armi-oggetti-militari': 'Armi e oggetti militari',
-    'ceramiche-porcellane': 'Ceramiche e porcellane',
-    'dipinti-e-pitture': 'Dipinti e pitture',
-    'fotografie': 'Fotografie',
-    'gioielli-accessori': 'Gioielli e accessori',
-    'libri-documenti': 'Libri e documenti',
-    'mobili-arredi': 'Mobili e arredi',
-    'modelli-manufatti-tecnici': 'Modelli e manufatti tecnici',
-    'monete-medaglie': 'Monete e medaglie',
-    'oggetti-vetro': 'Oggetti in vetro',
-    'sculture': 'Sculture',
-    'stampe': 'Stampe',
-    'strumenti-scientifici-musicali': 'Strumenti scientifici e musicali',
-    'tessuti-abbigliamento': 'Tessuti e abbigliamento'
-}
 PROFILES = {
-    # I nomi presentati all'utente sono descrittivi. Gli ID EDC non vengono modificati.
-    'museum_nl_01': {
-        'name': 'Museo olandese',
-        'credentials': 'Museo accreditato con progetto culturale autorizzato',
-        'group': 'Partecipanti principali'
-    },
-    'museum_nl_02': {
-        'name': 'Museo senza autorizzazione al progetto culturale',
-        'credentials': 'Museo accreditato, ma privo di un progetto culturale autorizzato',
-        'group': 'Partecipanti principali'
-    },
-    'university_it_01': {
-        'name': 'Altro ente (es. università)',
-        'credentials': 'Ente senza attestazioni riconosciute per accedere ai dataset',
-        'group': 'Partecipanti principali'
-    },
-    'heritage_authority_01': {
-        'name': 'Autorità di tutela del patrimonio',
-        'credentials': 'Autorità pubblica con mandato valido di tutela',
-        'group': 'Partecipanti principali'
-    },
-    'test_r2_only_01': {
-        'name': 'Partecipante a progetto senza accreditamento',
-        'credentials': 'Progetto culturale autorizzato, senza accreditamento museale',
-        'group': 'Altri profili di prova'
-    },
-    'test_r1_r3_01': {
-        'name': 'Museo accreditato con mandato di tutela',
-        'credentials': 'Accreditamento museale e mandato pubblico di tutela',
-        'group': 'Altri profili di prova'
-    },
-    'test_r2_r3_01': {
-        'name': 'Autorità di tutela con progetto culturale',
-        'credentials': 'Progetto culturale autorizzato e mandato pubblico di tutela',
-        'group': 'Altri profili di prova'
-    },
-    'test_r1_r2_r3_01': {
-        'name': 'Museo con progetto autorizzato e mandato di tutela',
-        'credentials': 'Accreditamento, progetto culturale autorizzato e mandato di tutela',
-        'group': 'Altri profili di prova'
-    }
+    'logistics_operator_01': {'name': 'Operatore logistico italiano accreditato',
+        'credentials': 'Accreditamento e progetto intralogistico autorizzato (R1 + R2)',
+        'group': 'Partecipanti principali'},
+    'logistics_operator_02': {'name': 'Operatore senza progetto autorizzato',
+        'credentials': 'Accreditamento valido, autorizzazione al progetto assente (solo R1)',
+        'group': 'Partecipanti principali'},
+    'research_partner_01': {'name': 'Partner di ricerca senza attestazioni',
+        'credentials': 'Nessuna attestazione riconosciuta per accedere ai dataset',
+        'group': 'Partecipanti principali'},
+    'facility_supervisor_01': {'name': 'Supervisore di stabilimento',
+        'credentials': 'Mandato attivo di supervisione intralogistica (R3)',
+        'group': 'Partecipanti principali'},
+    'test_r2_only_01': {'name': 'Progetto senza accreditamento',
+        'credentials': 'Progetto autorizzato, senza accreditamento (solo R2)',
+        'group': 'Altri profili di prova'},
+    'test_r1_r3_01': {'name': 'Operatore con mandato di supervisione',
+        'credentials': 'Accreditamento e mandato di supervisione (R1 + R3)',
+        'group': 'Altri profili di prova'},
+    'test_r2_r3_01': {'name': 'Supervisore con progetto autorizzato',
+        'credentials': 'Progetto autorizzato e mandato di supervisione (R2 + R3)',
+        'group': 'Altri profili di prova'},
+    'test_r1_r2_r3_01': {'name': 'Operatore con tutti i requisiti',
+        'credentials': 'Accreditamento, progetto e supervisione (R1 + R2 + R3)',
+        'group': 'Altri profili di prova'}
 }
 assets = {a['asset_id']: a for a in json.loads((ROOT / 'config/edc-assets.json').read_text(encoding='utf-8'))['assets']}
 
 def label(asset_id):
-    short = asset_id.removeprefix('rijksmuseum-').removesuffix('-10-opere-unificate').removesuffix('-25-campi')
-    return LABELS.get(short, short.replace('-', ' ').capitalize())
+    return assets.get(asset_id, {}).get('label') or asset_id.removeprefix('intralog-').replace('-', ' ').capitalize()
+
 
 state = {'identity': None, 'catalog': None, 'offer': None, 'neg': None,
          'transfer': None, 'verified': None, 'objects': None, 'events': []}
@@ -195,7 +162,7 @@ def execute(action, body):
     elif action == 'discover':
         out = cli('catalogo')
         offered = []
-        for match in re.finditer(r'^\s*-\s*(rijksmuseum-[\w-]+)\s*\|\s*OFFERTA\s*$', out, re.M):
+        for match in re.finditer(r'^\s*-\s*(intralog-[\w-]+)\s*\|\s*OFFERTA\s*$', out, re.M):
             a = match.group(1)
             if a in assets and a not in offered:
                 offered.append(a)
@@ -274,12 +241,12 @@ def execute(action, body):
         if allowed not in actual.parents or not actual.is_file() or actual.suffix != '.json':
             raise RuntimeError('JSON ricevuto non trovato nell’area autorizzata')
         objects = json.loads(actual.read_text(encoding='utf-8'))
-        if not isinstance(objects, list):
-            raise RuntimeError('Struttura del file ricevuto non compatibile con la galleria')
+        if not isinstance(objects, list) or not all(isinstance(item, dict) for item in objects):
+            raise RuntimeError('Struttura del file ricevuto non compatibile con l’esploratore dei record')
         state['verified'] = {'state': status, 'checks': checks,
                              'sha256': field(out, 'SHA-256'), 'file': str(relative)}
         state['objects'] = objects
-        log('Integrità verificata: sei controlli superati. Galleria accessibile.')
+        log('Integrità verificata: sei controlli superati. Esploratore dei record accessibile.')
     elif action == 'new':
         # Crea una nuova sessione VISIVA, non rimuove accordi o audit da EDC.
         clear('identity')
@@ -290,7 +257,7 @@ def execute(action, body):
 
 
 class Handler(BaseHTTPRequestHandler):
-    server_version = 'RijksmuseumLocalPortal/1.0'
+    server_version = 'INTRALOGLocalPortal/1.0'
 
     def log_message(self, format, *args):
         return  # niente identificativi delle richieste nei log stdout
@@ -330,7 +297,7 @@ class Handler(BaseHTTPRequestHandler):
         cookie = SimpleCookie()
         try:
             cookie.load(self.headers.get('Cookie', ''))
-            item = cookie.get('rijks_provider_session')
+            item = cookie.get('intralog_provider_session')
             token = item.value if item else ''
         except Exception:
             return False
@@ -345,7 +312,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             cookie = SimpleCookie()
             cookie.load(self.headers.get('Cookie', ''))
-            return cookie['rijks_provider_session'].value
+            return cookie['intralog_provider_session'].value
         except (KeyError, ValueError):
             return None
 
@@ -366,28 +333,28 @@ class Handler(BaseHTTPRequestHandler):
         token = secrets.token_urlsafe(32)
         PROVIDER_SESSIONS[token] = time.monotonic() + PROVIDER_SESSION_TTL
         return self.answer(200, {'authenticated': True}, extra_headers={
-            'Set-Cookie': f'rijks_provider_session={token}; HttpOnly; SameSite=Strict; Path=/; Max-Age={PROVIDER_SESSION_TTL}'})
+            'Set-Cookie': f'intralog_provider_session={token}; HttpOnly; SameSite=Strict; Path=/; Max-Age={PROVIDER_SESSION_TTL}'})
 
     def provider_logout(self):
         cookie = SimpleCookie()
         try:
             cookie.load(self.headers.get('Cookie', ''))
-            if 'rijks_provider_session' in cookie:
-                PROVIDER_SESSIONS.pop(cookie['rijks_provider_session'].value, None)
+            if 'intralog_provider_session' in cookie:
+                PROVIDER_SESSIONS.pop(cookie['intralog_provider_session'].value, None)
         except Exception:
             pass
         return self.answer(200, {'authenticated': False}, extra_headers={
-            'Set-Cookie': 'rijks_provider_session=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0'})
+            'Set-Cookie': 'intralog_provider_session=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0'})
 
     def provider_gallery_route(self, route):
         if not self.provider_authenticated():
             return self.answer(403, 'Accesso Provider richiesto.', 'text/plain; charset=utf-8')
-        match = re.fullmatch(r'/provider/(gallery|opera|image)/([a-z0-9-]+)(?:/(\d+))?', route)
+        match = re.fullmatch(r'/provider/(gallery|record|opera|image)/([a-z0-9-]+)(?:/(\d+))?', route)
         if not match:
             return self.answer(404, {'error': 'Risorsa non disponibile'})
         view, asset_id, index = match.groups()
         if asset_id not in assets or (view != 'gallery' and index is None) or (view == 'gallery' and index is not None):
-            return self.answer(404, {'error': 'Asset o opera non presente nel registro'})
+            return self.answer(404, {'error': 'Asset o record non presente nel registro'})
         try:
             objects = load_local_objects(ROOT, asset_id, assets[asset_id])
         except (OSError, ValueError, TypeError, json.JSONDecodeError) as exc:
@@ -397,19 +364,20 @@ class Handler(BaseHTTPRequestHandler):
         if view == 'gallery':
             markup = render_gallery(objects, {'asset_id': asset_id})
             markup = markup.replace('href="/"', 'href="/provider"')
+            markup = markup.replace('href="/record/', 'href="/provider/record/' + asset_id + '/')
             markup = markup.replace('href="/opera/', 'href="/provider/opera/' + asset_id + '/')
             markup = markup.replace('src="/image/', 'src="/provider/image/' + asset_id + '/')
             return self.answer(200, markup, 'text/html; charset=utf-8')
         idx = int(index)
         if not 0 <= idx < len(objects):
-            return self.answer(404, {'error': 'Indice opera non disponibile'})
+            return self.answer(404, {'error': 'Indice record non disponibile'})
         obj = objects[idx]
-        if view == 'opera':
+        if view in ('record', 'opera'):
             markup = render_opera_in_preparazione(obj, idx)
             markup = markup.replace('href="/gallery"', 'href="' + base + '"')
             markup = markup.replace('src="/image/', 'src="/provider/image/' + asset_id + '/')
             return self.answer(200, markup, 'text/html; charset=utf-8')
-        number = str(obj.get('inventory_numbers', ''))
+        number = str(obj.get('record_id', ''))
         if not re.fullmatch(r'[A-Za-z0-9._-]{1,80}', number):
             return self.answer(404, {'error': 'Immagine non disponibile'})
         file = IMAGE_DIR / (number + '.jpg')
@@ -441,7 +409,7 @@ class Handler(BaseHTTPRequestHandler):
             if not self.provider_authenticated():
                 return self.answer(403, {'error': 'Autenticazione Provider richiesta'})
             return self.answer(200, provider_snapshot(ROOT, assets, label))
-        if route.startswith('/provider/gallery/') or route.startswith('/provider/opera/') or route.startswith('/provider/image/'):
+        if route.startswith('/provider/gallery/') or route.startswith('/provider/record/') or route.startswith('/provider/opera/') or route.startswith('/provider/image/'):
             return self.provider_gallery_route(route)
         if route == '/app.js':
             return self._static('app.js', 'application/javascript; charset=utf-8')
@@ -451,8 +419,8 @@ class Handler(BaseHTTPRequestHandler):
             return self._static('portal.css', 'text/css; charset=utf-8')
         if route == '/style.css':
             return self._static('style.css', 'text/css; charset=utf-8')
-        if route == '/hero-art.webp':
-            return self._static('assets/hero-art.webp', 'image/webp')
+        if re.fullmatch(r'/assets/[a-z0-9-]+\.svg', route):
+            return self._static(route.lstrip('/'), 'image/svg+xml')
         if route == '/api/status':
             with LOCK:
                 return self.answer(200, shape())
@@ -460,25 +428,25 @@ class Handler(BaseHTTPRequestHandler):
             with LOCK:
                 shape()
                 if not state['verified'] or not state['objects']:
-                    return self.answer(403, 'Galleria disponibile solo dopo il trasferimento verificato.', 'text/plain; charset=utf-8')
+                    return self.answer(403, 'Esploratore dei record disponibile solo dopo il trasferimento verificato.', 'text/plain; charset=utf-8')
                 html = render_gallery(state['objects'], {'asset_id': state['offer']['asset_id']})
                 # Torna al Consumer, non alla nuova Home, conservando la sessione visiva.
                 html = html.replace('href="/"', 'href="/consumer"')
                 return self.answer(200, html, 'text/html; charset=utf-8')
-        if route.startswith('/opera/') or route.startswith('/image/'):
+        if route.startswith('/record/') or route.startswith('/opera/') or route.startswith('/image/'):
             is_img = route.startswith('/image/')
             try:
                 index = int(route.rsplit('/', 1)[1])
             except ValueError:
-                return self.answer(404, {'error': 'Opera sconosciuta'})
+                return self.answer(404, {'error': 'Record sconosciuto'})
             with LOCK:
                 shape()
                 objs = state['objects'] if state['verified'] else None
                 if not isinstance(objs, list) or not 0 <= index < len(objs):
-                    return self.answer(403, {'error': 'Opera non disponibile senza accesso verificato'})
+                    return self.answer(403, {'error': 'Record non disponibile senza accesso verificato'})
                 if not is_img:
                     return self.answer(200, render_opera_in_preparazione(objs[index], index), 'text/html; charset=utf-8')
-                number = str(objs[index].get('inventory_numbers', ''))
+                number = str(objs[index].get('record_id', ''))
                 if not re.fullmatch(r'[A-Za-z0-9._-]{1,80}', number):
                     return self.answer(404, {'error': 'Immagine non disponibile'})
                 file = IMAGE_DIR / (number + '.jpg')
@@ -544,12 +512,10 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--port', default=PORT_DEFAULT, type=int)
     args = parser.parse_args()
-    if ROOT.name != PROJECT:
-        raise SystemExit('STOP: installare SOLO in rijksmuseum-edc-interfaccia (mai nel progetto originale).')
     with LOCK:
         shape()
     httpd = ThreadingHTTPServer(('127.0.0.1', args.port), Handler)
-    print(f'Portale Rijksmuseum pronto: http://127.0.0.1:{args.port}')
+    print(f'Portale INTRALOG pronto: http://127.0.0.1:{args.port}')
     print('Collegato esclusivamente alla copia:', ROOT)
     print('Per arrestare il portale: Ctrl+C')
     try:

@@ -21,5 +21,5 @@ dependencies {
 }
 
 application {
-    mainClass.set("org.rijksmuseum.dataspace.dataplane.RijksmuseumDataPlaneMain")
+    mainClass.set("org.intralog.dataspace.dataplane.IntralogDataPlaneMain")
 }

@@ -1,11 +1,11 @@
-name: rijksmuseum-edc-interfaccia
+name: intralog-edc
 services:
   provider:
     image: eclipse-temurin:21-jre
     environment:
       JAVA_TOOL_OPTIONS: "-Xmx512m"
-      TESI_SCENARIO_REGISTRY_PATH: /project/config/attestazioni.json
-      TESI_ASSET_REGISTRY_PATH: /project/config/edc-assets.properties
+      INTRALOG_SCENARIO_REGISTRY_PATH: /project/config/attestazioni.json
+      INTRALOG_ASSET_REGISTRY_PATH: /project/config/edc-assets.properties
     volumes:
       - ./edc/control-plane/provider/build/libs/provider.jar:/app/provider.jar:ro
       - ./edc/provider/config.properties:/config/config.properties:ro
@@ -29,13 +29,13 @@ services:
     environment:
       JAVA_TOOL_OPTIONS: "-Xmx512m"
       DATA_PLANE_RECEIVED_DIR: "/received"
-      RIJKSMUSEUM_DATA_DIR: "/data/rijksmuseum"
+      INTRALOG_DATA_DIR: "/data/intralog"
     volumes:
-      - ./edc/data-plane/build/install/rijksmuseum-data-plane:/app:ro
+      - ./edc/data-plane/build/install/intralog-data-plane:/app:ro
       - ./config/edc-assets.properties:/config/edc-assets.properties:ro
-      - ./data/rijksmuseum:/data/rijksmuseum:ro
+      - ./data/intralog:/data/intralog:ro
       - ./data/received:/received
-    command: ["/app/bin/rijksmuseum-data-plane"]
+    command: ["/app/bin/intralog-data-plane"]
 
   auth-service:
     image: node:22-alpine
