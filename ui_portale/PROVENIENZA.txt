@@ -1,10 +1,8 @@
-Rijksmuseum Data Space — portale Discovery
+INTRALOG Data Space — risorse grafiche del portale
 
-Provenienza grafica:
-- Immagine della statua: scripts/demo_ui_assets/hero-art.webp dell'archivio della demo fornito dall'utente. È un'illustrazione decorativa, non una fotografia accertata di una specifica opera Rijksmuseum.
-- Foglio di stile storico delle schermate 2/3: scripts/demo_ui_assets/style.css della demo; copiato senza modifiche.
-- Renderer delle schermate 2/3: funzioni estratte da scripts/demo_museale.py della demo, già isolate e verificate nel pacchetto precedente.
-- Foto delle opere: risorse demo-ui/images recuperate dall'archivio utente.
-- Nuova prima interfaccia: index.html, app.js, portal.css, server.py.
+Le illustrazioni vettoriali assets/intralog-flow.svg, assets/intralog-record.svg e il segno grafico assets/intralog-mark.svg sono state create per questa adattazione del prototipo.
+Non incorporano fotografie, loghi ufficiali o risorse di terzi. Il segno INTRALOG è un’identità visiva del prototipo, non un marchio ufficiale fornito dal progetto.
 
-Nessun componente EDC, dataset sorgente o credenziale incluso nel pacchetto.
+La rappresentazione di magazzino, scaffali, robot mobili e unità di carico è schematica e decorativa; non rappresenta la disposizione di uno stabilimento reale né la telemetria di risorse operative.
+
+I record del portale provengono dai JSON locali del Provider o dai dataset ricevuti e verificati dal Consumer. Quando synthetic=true, la scheda segnala esplicitamente la natura sintetica del dato. Le immagini illustrative non attestano la provenienza dei record.

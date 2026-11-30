@@ -1,4 +1,4 @@
-package org.rijksmuseum.dataspace.dataplane;
+package org.intralog.dataspace.dataplane;
 
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
@@ -23,12 +23,12 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-public final class RijksmuseumOnStart extends HttpServlet implements OnStart {
+public final class IntralogOnStart extends HttpServlet implements OnStart {
 
     private static final long serialVersionUID = 1L;
 
     private static final String PUBLIC_URL =
-            "http://data-plane:8181/public/rijksmuseum/";
+            "http://data-plane:8181/public/intralog/";
 
     private static final SecureRandom RANDOM = new SecureRandom();
 
@@ -38,10 +38,10 @@ public final class RijksmuseumOnStart extends HttpServlet implements OnStart {
 
     private volatile Dataplane dataplane;
 
-    private final RijksmuseumAssetRegistry assetRegistry;
+    private final IntralogAssetRegistry assetRegistry;
 
-    public RijksmuseumOnStart(
-            RijksmuseumAssetRegistry assetRegistry
+    public IntralogOnStart(
+            IntralogAssetRegistry assetRegistry
     ) {
         this.assetRegistry = Objects.requireNonNull(assetRegistry);
     }
@@ -69,7 +69,7 @@ public final class RijksmuseumOnStart extends HttpServlet implements OnStart {
 
             return Result.failure(
                     new IllegalArgumentException(
-                            "Flusso Rijksmuseum PULL non valido"
+                            "Flusso Intralog PULL non valido"
                     )
             );
         }

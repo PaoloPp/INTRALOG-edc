@@ -4,14 +4,16 @@ edc/auth-service/keys/
 edc/auth-service/auth.env
 edc/provider/config.properties
 edc/consumer/config.properties
-data/rijksmuseum/
 data/received/
 evidence/
 __pycache__/
 .DS_Store
 
 # Dataset e risultati
-/data/
+/data/*
+!/data/intralog/
+/data/intralog/*
+!/data/intralog/intralog_*.json
 /evidence/
 /backups/
 *.zip
@@ -68,9 +70,5 @@ ui_portale/.portale-backups/
 *.secret
 *.pid
 
-# Risorse grafiche in attesa di verifica dei diritti
-ui_portale/demo-ui/images/
-ui_portale/assets/hero-art.webp
-
-# Metadati ausiliari delle opere: distribuzione separata
-/ui_portale/demo-ui/autori_dipinti.json
+# Dati reali e import temporanei (mai aggiungerli al repository)
+/imports/

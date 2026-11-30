@@ -9,4 +9,6 @@ dependencies {
 
     implementation(libs.edc.control.plane.core)
 
+    testImplementation(libs.edc.junit)
+
 }

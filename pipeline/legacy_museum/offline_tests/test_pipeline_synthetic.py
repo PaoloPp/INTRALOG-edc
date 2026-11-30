@@ -1,7 +1,7 @@
 """Test offline 01, 02, 03, 07, 09 con dati interamente sintetici.
 
 Esecuzione dalla radice della repository:
-  python -m unittest discover -s pipeline/offline_tests -v
+  python -m unittest discover -s pipeline/legacy_museum/offline_tests -v
 
 La suite NON utilizza file museali, servizi di rete, né modifica i sorgenti.
 """
@@ -24,12 +24,12 @@ from pathlib import Path
 from unittest.mock import patch
 from zipfile import ZipFile
 
-REPO = Path(__file__).resolve().parents[2]
-INGESTION = REPO / "pipeline/01_ingestion/estrai_rijksmuseum_csv.py"
-CORE = REPO / "pipeline/02_normalizzazione/macrocategorie_25_campi/macrocategorie_core_14.py"
-PROFILING = REPO / "pipeline/03_profiling/profiling.py"
-METADATA = REPO / "pipeline/07_metadati/genera_metadati_fase7.py"
-POLICY = REPO / "pipeline/09_policy_odrl/genera_policy_fase9.py"
+REPO = Path(__file__).resolve().parents[3]
+INGESTION = REPO / "pipeline/legacy_museum/01_ingestion/estrai_rijksmuseum_csv.py"
+CORE = REPO / "pipeline/legacy_museum/02_normalizzazione/macrocategorie_25_campi/macrocategorie_core_14.py"
+PROFILING = REPO / "pipeline/legacy_museum/03_profiling/profiling.py"
+METADATA = REPO / "pipeline/legacy_museum/07_metadati/genera_metadati_fase7.py"
+POLICY = REPO / "pipeline/legacy_museum/09_policy_odrl/genera_policy_fase9.py"
 
 
 def module_from_file(name: str, path: Path):

@@ -1,0 +1,372 @@
+[
+  {
+    "record_id": "MOVE-001",
+    "title": "Movimenti materiali · MOVE-001",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "MOVE-001",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-001"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MOVE-002",
+    "title": "Movimenti materiali · MOVE-002",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "MOVE-002",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-002"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MOVE-003",
+    "title": "Movimenti materiali · MOVE-003",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "MOVE-003",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-003"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MOVE-004",
+    "title": "Movimenti materiali · MOVE-004",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "MOVE-004",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-004"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MOVE-005",
+    "title": "Movimenti materiali · MOVE-005",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "MOVE-005",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-005"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MOVE-006",
+    "title": "Movimenti materiali · MOVE-006",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "MOVE-006",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-006"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MOVE-007",
+    "title": "Movimenti materiali · MOVE-007",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "MOVE-007",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-007"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MOVE-008",
+    "title": "Movimenti materiali · MOVE-008",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "MOVE-008",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-008"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MOVE-009",
+    "title": "Movimenti materiali · MOVE-009",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "MOVE-009",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-009"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "MOVE-010",
+    "title": "Movimenti materiali · MOVE-010",
+    "category": "movimenti-materiali",
+    "description": "Eventi di prelievo, deposito e movimentazione interna. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "MOVE-010",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "WMS",
+    "measurements": {
+      "quantity": {
+        "value": 24,
+        "unit": "pieces"
+      },
+      "event_type": "deposit",
+      "duration": {
+        "value": 45,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-010"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

@@ -1,4 +1,4 @@
-package org.rijksmuseum.dataspace.dataplane;
+package org.intralog.dataspace.dataplane;
 
 import org.eclipse.dataplane.domain.DataAddress;
 import org.eclipse.dataplane.domain.Result;
@@ -16,16 +16,16 @@ import java.security.MessageDigest;
 import java.time.Duration;
 import java.util.HexFormat;
 
-public final class RijksmuseumConsumerOnStarted implements OnStarted {
+public final class IntralogConsumerOnStarted implements OnStarted {
 
     private static final long DEFAULT_MAX_BYTES =
             1024L * 1024 * 1024;
 
-    private final RijksmuseumAssetRegistry assetRegistry;
+    private final IntralogAssetRegistry assetRegistry;
     private final long maxBytes;
 
-    public RijksmuseumConsumerOnStarted(
-            RijksmuseumAssetRegistry assetRegistry
+    public IntralogConsumerOnStarted(
+            IntralogAssetRegistry assetRegistry
     ) {
         this.assetRegistry =
                 java.util.Objects.requireNonNull(assetRegistry);
@@ -82,7 +82,7 @@ public final class RijksmuseumConsumerOnStarted implements OnStarted {
                     || endpoint.getPort() != 8181
                     || endpoint.getRawPath() == null
                     || !endpoint.getRawPath().startsWith(
-                            "/public/rijksmuseum/")
+                            "/public/intralog/")
                     || endpoint.getRawQuery() != null
                     || endpoint.getRawFragment() != null
                     || endpoint.getRawUserInfo() != null) {
@@ -144,9 +144,9 @@ public final class RijksmuseumConsumerOnStarted implements OnStarted {
 
             Files.createDirectories(folder.getParent());
 
-            System.out.println("Rijksmuseum DataFlow ID: " + flowId);
+            System.out.println("Intralog DataFlow ID: " + flowId);
             System.out.println(
-                    "Rijksmuseum Agreement ID: " + flow.getAgreementId()
+                    "Intralog Agreement ID: " + flow.getAgreementId()
             );
 
             Path output = folder.resolve(
@@ -155,7 +155,7 @@ public final class RijksmuseumConsumerOnStarted implements OnStarted {
             // Il file temporaneo resta fuori dalla directory
             // definitiva finché il download non è riuscito.
             Path temporary = Files.createTempFile(
-                    folder.getParent(), "rijksmuseum-", ".part"
+                    folder.getParent(), "intralog-", ".part"
             );
 
             try {
@@ -268,7 +268,7 @@ public final class RijksmuseumConsumerOnStarted implements OnStarted {
                                 Files.newOutputStream(receiptTemporary)) {
                             receipt.store(
                                     receiptStream,
-                                    "Rijksmuseum DataFlow receipt"
+                                    "Intralog DataFlow receipt"
                             );
                         }
 
@@ -278,7 +278,7 @@ public final class RijksmuseumConsumerOnStarted implements OnStarted {
                     }
 
                     System.out.println(
-                            "Rijksmuseum PULL ricevuto: "
+                            "Intralog PULL ricevuto: "
                             + total + " byte"
                     );
 

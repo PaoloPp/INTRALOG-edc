@@ -46,7 +46,7 @@ def _docker_published_port(private_port, role="provider"):
         return []
     try:
         result = subprocess.run(
-            ['docker', 'port', f'rijksmuseum-edc-interfaccia-{role}-1', f'{private_port}/tcp'],
+            ['docker', 'port', f'intralog-edc-{role}-1', f'{private_port}/tcp'],
             capture_output=True, text=True, timeout=4, check=False)
     except (OSError, subprocess.TimeoutExpired):
         return []
@@ -89,7 +89,7 @@ def management_config(root=ROOT, role="provider"):
         return None, (
             f'Management API non raggiungibile dal Mac su 127.0.0.1. '
             f'Porta interna {container_port}; porte host Docker: {published}. '
-            f'Controllare `docker port rijksmuseum-edc-interfaccia-{role}-1 '
+            f'Controllare `docker port intralog-edc-{role}-1 '
             f'{container_port}/tcp` e la pubblicazione della porta, senza modificare EDC.')
     return {'base': f'http://127.0.0.1:{host_port}{prefix}', 'key': key,
             'participant': p.get('edc.participant.id')}, None
@@ -390,9 +390,9 @@ def _safe_path(root, candidate):
     if root not in resolved.parents or not resolved.is_file() or resolved.is_symlink():
         raise ValueError('JSON sorgente assente nella copia del progetto')
     # Il Provider non legge MAI data/received: quel percorso è riservato al Consumer.
-    originals = (root / 'data/rijksmuseum').resolve()
+    originals = (root / 'data/intralog').resolve()
     if originals not in resolved.parents:
-        raise ValueError('Il JSON non proviene da data/rijksmuseum (sorgenti Provider)')
+        raise ValueError('Il JSON non proviene da data/intralog (sorgenti Provider)')
     if resolved.stat().st_size > 30_000_000:
         raise ValueError('Dimensione JSON non ammessa')
     return resolved
@@ -408,27 +408,18 @@ def _candidate_paths(root, asset_id, asset):
     property_file = root / 'config/edc-assets.properties'
     if property_file.is_file() and not property_file.is_symlink():
         for key, value in properties(property_file).items():
-            if asset_id in key and value.endswith('.json'):
-                yield value
+            if key == 'asset.' + asset_id and value.endswith('.json'):
+                yield 'data/intralog/' + value if Path(value).name == value else value
     # Un mapping amministrativo locale NON modifica il registro asset.
     mapping_file = root / 'ui_portale/provider_sources.json'
     if mapping_file.is_file() and not mapping_file.is_symlink():
         mapping = json.loads(mapping_file.read_text(encoding='utf-8'))
         if isinstance(mapping, dict) and isinstance(mapping.get(asset_id), str):
             yield mapping[asset_id]
-    # Associazione verificabile sul modello di nomi dei 14 file originali.
-    # Questi sono file Provider, MAI le copie ricevute in data/received/workflow.
-    match = re.fullmatch(r'rijksmuseum-([a-z0-9-]+)-10-opere-unificate', asset_id)
-    if match:
-        slug = match.group(1).replace('-', '_')
-        yield f'data/rijksmuseum/rijksmuseum_{slug}_10_opere_unificate.json'
-    # Fallback prudente: un solo file JSON omonimo all'asset sotto data/.
-    data_dir = root / 'data'
-    if data_dir.is_dir():
-        for candidate in (f'{asset_id}.json', f'{asset_id.removeprefix("rijksmuseum-")}.json'):
-            found = list(data_dir.rglob(candidate))
-            if len(found) == 1:
-                yield str(found[0].relative_to(root))
+    # Il registro esplicito è la fonte dei nomi file, senza ricercare copie ricevute.
+    filename = asset.get('filename')
+    if isinstance(filename, str) and Path(filename).name == filename:
+        yield 'data/intralog/' + filename
 
 
 def load_local_objects(root, asset_id, asset):
@@ -440,7 +431,7 @@ def load_local_objects(root, asset_id, asset):
             path = _safe_path(root, candidate)
             objects = json.loads(path.read_text(encoding='utf-8'))
             if not isinstance(objects, list) or not all(isinstance(v, dict) for v in objects):
-                raise ValueError('Il JSON sorgente non è una lista di opere')
+                raise ValueError('Il JSON sorgente non è una lista di record')
             return objects
         except (OSError, TypeError, ValueError, json.JSONDecodeError) as exc:
             issues.append(str(exc))

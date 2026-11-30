@@ -28,7 +28,7 @@ import java.util.Objects;
 import java.util.function.Predicate;
 
 /**
- * Registro locale di attestazioni fittizie per lo Scenario A della tesi.
+ * Registro locale di attestazioni simulate per lo Scenario A INTRALOG.
  *
  * Non verifica firme digitali o Verifiable Credentials e non autentica i
  * partecipanti: il controllo dell'identita' resta affidato all'IAM mock.
@@ -36,9 +36,9 @@ import java.util.function.Predicate;
  */
 public final class ScenarioAttestationRegistry {
 
-    private static final String MUSEUM_ACCREDITATION = "ExperimentalMuseumAccreditation";
-    private static final String CULTURAL_PROJECT = "ExperimentalCulturalProjectAuthorization";
-    private static final String HERITAGE_MANDATE = "ExperimentalHeritageProtectionMandate";
+    private static final String LOGISTICS_ACCREDITATION = "ExperimentalLogisticsOperatorAccreditation";
+    private static final String INTRALOGISTICS_PROJECT = "ExperimentalIntralogisticsProjectAuthorization";
+    private static final String FACILITY_MANDATE = "ExperimentalFacilitySupervisionMandate";
 
     private final Map<?, ?> root;
     private final String trustedIssuer;
@@ -63,34 +63,34 @@ public final class ScenarioAttestationRegistry {
         }
     }
 
-    /** R1: museo olandese con accreditamento attivo e valido. */
-    public boolean isAccreditedDutchMuseum(String consumerId, LocalDate onDate) {
-        return hasValidCredential(consumerId, MUSEUM_ACCREDITATION, onDate, claims ->
-                "museum".equals(claims.get("organization_type")) &&
-                        "NL".equals(claims.get("country_code")) &&
+    /** R1: operatore logistico italiano con accreditamento attivo e valido. */
+    public boolean isAccreditedLogisticsOperator(String consumerId, LocalDate onDate) {
+        return hasValidCredential(consumerId, LOGISTICS_ACCREDITATION, onDate, claims ->
+                "logistics_operator".equals(claims.get("organization_type")) &&
+                        "IT".equals(claims.get("country_code")) &&
                         "active".equals(claims.get("accreditation_status")));
     }
 
-    /** R2: progetto culturale approvato del medesimo Consumer e valido per l'asset. */
-    public boolean hasApprovedCulturalProject(String consumerId, String assetId, LocalDate onDate) {
+    /** R2: progetto di intralogistica approvato del medesimo Consumer e valido per l'asset. */
+    public boolean hasApprovedIntralogisticsProject(String consumerId, String assetId, LocalDate onDate) {
         if (nonBlankString(assetId) == null) {
             return false;
         }
-        return hasValidCredential(consumerId, CULTURAL_PROJECT, onDate, claims ->
+        return hasValidCredential(consumerId, INTRALOGISTICS_PROJECT, onDate, claims ->
                 nonBlankString(claims.get("project_id")) != null &&
                         isApprovedProjectType(claims.get("project_type")) &&
                         "approved".equals(claims.get("project_status")) &&
                         scopeContains(claims.get("asset_scope"), assetId));
     }
 
-    /** R3: autorita' pubblica con mandato di tutela attivo e valido per l'asset. */
-    public boolean hasActiveHeritageMandate(String consumerId, String assetId, LocalDate onDate) {
+    /** R3: gestore di stabilimento con mandato di supervisione attivo e valido per l'asset. */
+    public boolean hasActiveFacilityMandate(String consumerId, String assetId, LocalDate onDate) {
         if (nonBlankString(assetId) == null) {
             return false;
         }
-        return hasValidCredential(consumerId, HERITAGE_MANDATE, onDate, claims ->
-                "public_authority".equals(claims.get("organization_type")) &&
-                        "cultural_heritage_protection".equals(claims.get("mandate_type")) &&
+        return hasValidCredential(consumerId, FACILITY_MANDATE, onDate, claims ->
+                "facility_operator".equals(claims.get("organization_type")) &&
+                        "intralogistics_supervision".equals(claims.get("mandate_type")) &&
                         "active".equals(claims.get("mandate_status")) &&
                         scopeContains(claims.get("asset_scope"), assetId));
     }
@@ -139,9 +139,9 @@ public final class ScenarioAttestationRegistry {
     }
 
     private static boolean isApprovedProjectType(Object value) {
-        return "catalogazione".equals(value) ||
-                "digitalizzazione".equals(value) ||
-                "conservazione".equals(value);
+        return "material_flow_coordination".equals(value) ||
+                "intralogistics_optimization".equals(value) ||
+                "predictive_maintenance".equals(value);
     }
 
     private static boolean scopeContains(Object scope, String assetId) {

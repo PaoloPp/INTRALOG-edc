@@ -1,0 +1,342 @@
+[
+  {
+    "record_id": "RESOURCE-001",
+    "title": "Stato delle risorse · RESOURCE-001",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "RESOURCE-001",
+    "status": "available",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "RESOURCE-002",
+    "title": "Stato delle risorse · RESOURCE-002",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "RESOURCE-002",
+    "status": "available",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "RESOURCE-003",
+    "title": "Stato delle risorse · RESOURCE-003",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "RESOURCE-003",
+    "status": "available",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "RESOURCE-004",
+    "title": "Stato delle risorse · RESOURCE-004",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "RESOURCE-004",
+    "status": "available",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "RESOURCE-005",
+    "title": "Stato delle risorse · RESOURCE-005",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "RESOURCE-005",
+    "status": "available",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "RESOURCE-006",
+    "title": "Stato delle risorse · RESOURCE-006",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "RESOURCE-006",
+    "status": "available",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "RESOURCE-007",
+    "title": "Stato delle risorse · RESOURCE-007",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "RESOURCE-007",
+    "status": "available",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "RESOURCE-008",
+    "title": "Stato delle risorse · RESOURCE-008",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "RESOURCE-008",
+    "status": "available",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "RESOURCE-009",
+    "title": "Stato delle risorse · RESOURCE-009",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "RESOURCE-009",
+    "status": "available",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "RESOURCE-010",
+    "title": "Stato delle risorse · RESOURCE-010",
+    "category": "stato-risorse",
+    "description": "Disponibilità operativa di mezzi, stazioni e sistemi di movimentazione. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "RESOURCE-010",
+    "status": "available",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "SCADA",
+    "measurements": {
+      "availability": {
+        "value": 98.5,
+        "unit": "%"
+      },
+      "operating_hours": {
+        "value": 120,
+        "unit": "h"
+      },
+      "fault_active": false
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

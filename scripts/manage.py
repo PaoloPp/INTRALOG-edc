@@ -1,4 +1,4 @@
-"""Gestione autonoma dell'infrastruttura Rijksmuseum EDC essenziale.
+"""Gestione autonoma dell'infrastruttura Intralog EDC essenziale.
 
 Prepara credenziali e configurazioni locali, verifica i 14 dataset pubblicati,
 compila i componenti Java e gestisce i servizi Docker.
@@ -24,7 +24,7 @@ def run(*args, cwd=ROOT):
 
 
 def verify_datasets():
-    """Verifica presenza, dimensione e SHA-256 dei 14 asset dichiarati."""
+    """Verifica file, SHA-256 e numero di record dei 14 asset dichiarati."""
     registry_path = ROOT / 'config/edc-assets.json'
     assets = json.loads(registry_path.read_text(encoding='utf-8'))['assets']
     if len(assets) != 14:
@@ -40,9 +40,9 @@ def verify_datasets():
         if Path(filename).name != filename or not filename.endswith('.json'):
             raise RuntimeError(f'Nome file non valido per asset {asset_id}')
 
-        dataset = ROOT / 'data/rijksmuseum' / filename
+        dataset = ROOT / 'data/intralog' / filename
         if not dataset.is_file() or dataset.is_symlink():
-            raise RuntimeError(f'Dataset non trovato nel progetto: data/rijksmuseum/{filename}')
+            raise RuntimeError(f'Dataset non trovato nel progetto: data/intralog/{filename}')
 
         digest = hashlib.sha256()
         size = 0
@@ -53,6 +53,12 @@ def verify_datasets():
 
         if size != asset['size_bytes'] or digest.hexdigest() != asset['sha256']:
             raise RuntimeError(f'Dataset diverso dal registro (dimensione/SHA-256): {asset_id}')
+
+        records = json.loads(dataset.read_text(encoding='utf-8'))
+        count = asset.get('record_count')
+        if (not isinstance(records, list) or not all(isinstance(record, dict) for record in records)
+                or type(count) is not int or count <= 0 or len(records) != count):
+            raise RuntimeError(f'Numero o struttura dei record diversi dal registro: {asset_id}')
 
     print(f'Integrità verificata: {len(assets)} dataset JSON.')
 

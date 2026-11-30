@@ -10,7 +10,7 @@ from . import negoziazione, trasferimento, verifica
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='Rijksmuseum EDC Essenziale — discovery, negoziazione, trasferimento, audit')
+    parser = argparse.ArgumentParser(description='Intralog EDC Essenziale — discovery, negoziazione, trasferimento, audit')
     parser.add_argument('--progetto', default=Path('/project'), type=Path,
                         help='Percorso della radice di questo progetto EDC (all’interno del container: /project)')
     parser.add_argument('--api', default='http://consumer:29193/management/v4',

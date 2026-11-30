@@ -76,7 +76,7 @@ def _selector_asset(selector):
                               _field(selector, 'operator'))
     if left not in ('id', NS + 'id') or operator not in ('=', 'eq', 'EQ'):
         return None
-    if not isinstance(right, str) or not re.fullmatch(r'rijksmuseum-[a-z0-9-]{1,150}', right):
+    if not isinstance(right, str) or not re.fullmatch(r'intralog-[a-z0-9-]{1,150}', right):
         return None
     return right
 
@@ -167,7 +167,7 @@ def _bootstrap_compatible_creation(meta):
     asset = meta['asset_id']
     if meta['definition_id'] != 'contract-scenario-a-' + asset:
         raise OfferError('ID Contract Definition non coerente con bootstrap; ripubblicazione bloccata.')
-    if meta['access_policy'] != 'policy-catalogo-rijk' or meta['contract_policy'] != 'policy-scenario-a-' + asset:
+    if meta['access_policy'] != 'policy-catalogo-intralog' or meta['contract_policy'] != 'policy-scenario-a-' + asset:
         raise OfferError('Associazione alle policy diversa dal bootstrap approvato.')
     return {
         '@context': [MANAGEMENT_CONTEXT],
@@ -191,7 +191,7 @@ def _validate_normalized(meta, asset_id, policy_ids, asset_ids):
         raise OfferError('Asset non registrato nel Provider; nessuna modifica applicata.')
     if meta['access_policy'] not in policy_ids or meta['contract_policy'] not in policy_ids:
         raise OfferError('Policy referenziate non registrate: operazione bloccata.')
-    if meta['access_policy'] != 'policy-catalogo-rijk':
+    if meta['access_policy'] != 'policy-catalogo-intralog':
         raise OfferError('Access Policy diversa da quella approvata; operazione bloccata.')
     if not meta['contract_policy'].startswith('policy-scenario-a-'):
         raise OfferError('Contract Policy diversa dallo Scenario A: operazione bloccata.')
@@ -212,7 +212,7 @@ def _directory(root):
 
 
 def _archive_path(root, asset_id):
-    if not re.fullmatch(r'rijksmuseum-[a-z0-9-]{1,150}', asset_id):
+    if not re.fullmatch(r'intralog-[a-z0-9-]{1,150}', asset_id):
         raise OfferError('Asset ID non valido.')
     return _directory(root) / (asset_id + '.json')
 

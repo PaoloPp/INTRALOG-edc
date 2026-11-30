@@ -41,23 +41,23 @@ per test** e non pretende di coincidere con `config/attestazioni.json` del proge
 Dalla radice della repository, con Python 3.10+ (preferibilmente 3.11+):
 
 ```bash
-python3 -m unittest discover -s pipeline/offline_tests -v
+python3 -m unittest discover -s pipeline/legacy_museum/offline_tests -v
 ```
 
 I nuovi test usano soltanto librerie standard. I test delle altre fasi
-hanno dipendenze indicate nel `pipeline/offline_tests/requirements.txt`.
+hanno dipendenze indicate nel `pipeline/legacy_museum/offline_tests/requirements.txt`.
 
 ## Utilizzo su file esterni alla repository
 
 ```bash
-python3 pipeline/05_mappatura_semantica/valida_mappatura.py \
+python3 pipeline/legacy_museum/05_mappatura_semantica/valida_mappatura.py \
   /percorso/esterno/semantic_mapping_rijksmuseum_25_campi_4_colonne.csv
 
-python3 pipeline/06_arricchimento_semantico/valida_arricchimento.py \
+python3 pipeline/legacy_museum/06_arricchimento_semantico/valida_arricchimento.py \
   --normalized /percorso/esterno/dataset_25_campi.json \
   --enrichments /percorso/esterno/arricchimento_semantico.json
 
-python3 pipeline/08_requisiti_uso/verifica_scenario_a.py \
+python3 pipeline/legacy_museum/08_requisiti_uso/verifica_scenario_a.py \
   --request /percorso/esterno/request_sintetica.json \
   --provider-registry /percorso/esterno/registry_sintetico.json \
   --at 2026-11-20T12:00:00Z

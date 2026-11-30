@@ -1,1 +1,1 @@
-rootProject.name = "rijksmuseum-data-plane"
+rootProject.name = "intralog-data-plane"

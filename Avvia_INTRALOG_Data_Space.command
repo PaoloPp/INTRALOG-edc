@@ -5,9 +5,8 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-if [ "$(basename "$PWD")" != "rijksmuseum-edc-interfaccia" ] || [ ! -f "compose.yaml" ]; then
-  echo "ERRORE: questo avvio va collocato nella cartella rijksmuseum-edc-interfaccia."
-  echo "Il progetto originale non deve essere utilizzato."
+if [ ! -f "compose.yaml" ] || [ ! -f "config/edc-assets.json" ]; then
+  echo "ERRORE: questo avvio va collocato nella radice del progetto INTRALOG-edc."
   read -r -p "Premi Invio per chiudere..." _ || true
   exit 1
 fi
@@ -44,7 +43,7 @@ fi
   echo "Il portale non ha risposto. Controlla il messaggio d'errore del server nel Terminale."
 ) &
 
-printf '\nRijksmuseum Data Space — Portale Discovery\n'
+printf '\nINTRALOG Data Space — Portale Discovery\n'
 printf 'Cartella: %s\n' "$PWD"
 printf 'URL: %s\n' "$URL"
 printf 'Per chiudere il server, premi Ctrl+C in questa finestra.\n\n'

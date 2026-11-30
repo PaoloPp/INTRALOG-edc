@@ -41,14 +41,14 @@ public class PolicyFunctionsExtension implements ServiceExtension {
 
     private static final String EDC_NAMESPACE = "https://w3id.org/edc/v0.0.1/ns/";
 
-    private static final String MUSEUM_CONSTRAINT_KEY = EDC_NAMESPACE + "museumAccreditationValid";
-    private static final String PROJECT_CONSTRAINT_KEY = EDC_NAMESPACE + "culturalProjectAuthorizationValid";
-    private static final String MANDATE_CONSTRAINT_KEY = EDC_NAMESPACE + "heritageProtectionMandateValid";
+    private static final String OPERATOR_CONSTRAINT_KEY = EDC_NAMESPACE + "logisticsOperatorAccreditationValid";
+    private static final String PROJECT_CONSTRAINT_KEY = EDC_NAMESPACE + "intralogisticsProjectAuthorizationValid";
+    private static final String MANDATE_CONSTRAINT_KEY = EDC_NAMESPACE + "facilitySupervisionMandateValid";
     private static final Path REGISTRY_PATH = Path.of(
-            System.getenv().getOrDefault("TESI_SCENARIO_REGISTRY_PATH", "/project/config/attestazioni.json")
+            System.getenv().getOrDefault("INTRALOG_SCENARIO_REGISTRY_PATH", "/project/config/attestazioni.json")
     );
     private static final Path ASSET_REGISTRY_PATH = Path.of(
-            System.getenv().getOrDefault("TESI_ASSET_REGISTRY_PATH", "/project/config/edc-assets.properties")
+            System.getenv().getOrDefault("INTRALOG_ASSET_REGISTRY_PATH", "/project/config/edc-assets.properties")
     );
 
     @Inject
@@ -62,7 +62,7 @@ public class PolicyFunctionsExtension implements ServiceExtension {
 
     @Override
     public String name() {
-        return "Sample policy functions with Scenario A";
+        return "INTRALOG policy functions with Scenario A";
     }
 
     @Override
@@ -79,11 +79,11 @@ public class PolicyFunctionsExtension implements ServiceExtension {
 
         var registry = new ScenarioAttestationRegistry(REGISTRY_PATH, typeManager);
         var allowedAssets = readAllowedAssets();
-        registerScenarioFunction(MUSEUM_CONSTRAINT_KEY, ScenarioConstraintFunction.Requirement.MUSEUM_ACCREDITATION,
+        registerScenarioFunction(OPERATOR_CONSTRAINT_KEY, ScenarioConstraintFunction.Requirement.LOGISTICS_ACCREDITATION,
                 registry, allowedAssets, monitor);
-        registerScenarioFunction(PROJECT_CONSTRAINT_KEY, ScenarioConstraintFunction.Requirement.CULTURAL_PROJECT,
+        registerScenarioFunction(PROJECT_CONSTRAINT_KEY, ScenarioConstraintFunction.Requirement.INTRALOGISTICS_PROJECT,
                 registry, allowedAssets, monitor);
-        registerScenarioFunction(MANDATE_CONSTRAINT_KEY, ScenarioConstraintFunction.Requirement.HERITAGE_MANDATE,
+        registerScenarioFunction(MANDATE_CONSTRAINT_KEY, ScenarioConstraintFunction.Requirement.FACILITY_MANDATE,
                 registry, allowedAssets, monitor);
         monitor.info("Scenario A - registered policy evaluators for " + allowedAssets.size() + " assets");
     }

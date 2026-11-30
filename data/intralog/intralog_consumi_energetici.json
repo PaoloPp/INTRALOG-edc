@@ -1,0 +1,372 @@
+[
+  {
+    "record_id": "METER-001",
+    "title": "Consumi energetici · METER-001",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "METER-001",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "METER-002",
+    "title": "Consumi energetici · METER-002",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "METER-002",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "METER-003",
+    "title": "Consumi energetici · METER-003",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "METER-003",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "METER-004",
+    "title": "Consumi energetici · METER-004",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "METER-004",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "METER-005",
+    "title": "Consumi energetici · METER-005",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "METER-005",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "METER-006",
+    "title": "Consumi energetici · METER-006",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "METER-006",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "METER-007",
+    "title": "Consumi energetici · METER-007",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "METER-007",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "METER-008",
+    "title": "Consumi energetici · METER-008",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "METER-008",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "METER-009",
+    "title": "Consumi energetici · METER-009",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "METER-009",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "METER-010",
+    "title": "Consumi energetici · METER-010",
+    "category": "consumi-energetici",
+    "description": "Misure energetiche delle risorse e dei processi intralogistici. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "METER-010",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "ENERGY_MANAGER",
+    "measurements": {
+      "energy": {
+        "value": 12.4,
+        "unit": "kWh"
+      },
+      "power": {
+        "value": 2.1,
+        "unit": "kW"
+      },
+      "interval": {
+        "value": 60,
+        "unit": "min"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

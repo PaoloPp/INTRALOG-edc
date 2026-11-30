@@ -1,0 +1,402 @@
+[
+  {
+    "record_id": "AGV-001",
+    "title": "Missioni AGV · AGV-001",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "AGV-001",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-001"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AGV-002",
+    "title": "Missioni AGV · AGV-002",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "AGV-002",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-002"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AGV-003",
+    "title": "Missioni AGV · AGV-003",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "AGV-003",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-003"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AGV-004",
+    "title": "Missioni AGV · AGV-004",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "AGV-004",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-004"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AGV-005",
+    "title": "Missioni AGV · AGV-005",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "AGV-005",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-005"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AGV-006",
+    "title": "Missioni AGV · AGV-006",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "AGV-006",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-006"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AGV-007",
+    "title": "Missioni AGV · AGV-007",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "AGV-007",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-007"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AGV-008",
+    "title": "Missioni AGV · AGV-008",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "AGV-008",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-008"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AGV-009",
+    "title": "Missioni AGV · AGV-009",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "AGV-009",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-009"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "AGV-010",
+    "title": "Missioni AGV · AGV-010",
+    "category": "missioni-agv",
+    "description": "Ordini di trasporto e avanzamento delle missioni dei veicoli a guida automatica. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "AGV-010",
+    "status": "completed",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "FLEET_MANAGER",
+    "measurements": {
+      "distance": {
+        "value": 125,
+        "unit": "m"
+      },
+      "duration": {
+        "value": 180,
+        "unit": "s"
+      },
+      "load": {
+        "value": 320,
+        "unit": "kg"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {
+      "area_id": "AREA-02",
+      "location_id": "LINE-010"
+    },
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]

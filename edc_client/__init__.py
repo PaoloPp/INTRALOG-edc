@@ -1,1 +1,1 @@
-"""Rijksmuseum Essenziale: discovery, negoziazione, trasferimento e verifica EDC."""
+"""Intralog Essenziale: discovery, negoziazione, trasferimento e verifica EDC."""

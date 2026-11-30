@@ -1,4 +1,4 @@
-package org.rijksmuseum.dataspace.dataplane;
+package org.intralog.dataspace.dataplane;
 
 import java.net.URI;
 import java.nio.file.Path;
@@ -17,14 +17,14 @@ import org.glassfish.jersey.server.ResourceConfig;
 import org.glassfish.jersey.servlet.ServletContainer;
 
 /** Un solo processo Java per entrambi i ruoli DPS del laboratorio locale. */
-public final class RijksmuseumDataPlaneMain {
+public final class IntralogDataPlaneMain {
     public static void main(String[] args) throws Exception {
-        var registro = new RijksmuseumAssetRegistry(Path.of("/config/edc-assets.properties"));
-        var esposizione = new RijksmuseumOnStart(registro);
-        var ricezione = new RijksmuseumConsumerOnStarted(registro);
+        var registro = new IntralogAssetRegistry(Path.of("/config/edc-assets.properties"));
+        var esposizione = new IntralogOnStart(registro);
+        var ricezione = new IntralogConsumerOnStarted(registro);
 
         var dataplane = Dataplane.newInstance()
-                .id("rijksmuseum-shared-dataplane")
+                .id("intralog-shared-dataplane")
                 .endpoint(URI.create("http://data-plane:8181/api/v1/dataflows"))
                 .registerAuthorization(new Oauth2ClientCredentialsAuthorization(
                         "http://auth-service:8080/oauth2/jwks"))
@@ -63,7 +63,7 @@ public final class RijksmuseumDataPlaneMain {
         context.getServletHandler().addServletWithMapping(signalingServlet, "/api/*");
         var publicServlet = new ServletHolder(Source.EMBEDDED);
         publicServlet.setServlet(esposizione);
-        context.getServletHandler().addServletWithMapping(publicServlet, "/public/rijksmuseum/*");
+        context.getServletHandler().addServletWithMapping(publicServlet, "/public/intralog/*");
         server.setHandler(context);
         server.start();
         System.out.println("EDC laboratorio: UN solo Data Plane Java sulla porta 8181");

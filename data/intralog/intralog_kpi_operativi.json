@@ -1,0 +1,372 @@
+[
+  {
+    "record_id": "KPI-001",
+    "title": "KPI operativi · KPI-001",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "KPI-001",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:01:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-001"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "KPI-002",
+    "title": "KPI operativi · KPI-002",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "KPI-002",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:02:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-002"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "KPI-003",
+    "title": "KPI operativi · KPI-003",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "KPI-003",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:03:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-003"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "KPI-004",
+    "title": "KPI operativi · KPI-004",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "KPI-004",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:04:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-004"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "KPI-005",
+    "title": "KPI operativi · KPI-005",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "KPI-005",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:05:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-005"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "KPI-006",
+    "title": "KPI operativi · KPI-006",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "KPI-006",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:06:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-006"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "KPI-007",
+    "title": "KPI operativi · KPI-007",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "KPI-007",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:07:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-007"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "KPI-008",
+    "title": "KPI operativi · KPI-008",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-02",
+    "resource_id": "KPI-008",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:08:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-008"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "KPI-009",
+    "title": "KPI operativi · KPI-009",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-03",
+    "resource_id": "KPI-009",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:09:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-009"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  },
+  {
+    "record_id": "KPI-010",
+    "title": "KPI operativi · KPI-010",
+    "category": "kpi-operativi",
+    "description": "Indicatori di efficienza, puntualità e prestazioni del flusso materiali. Record dimostrativo sintetico; non rappresenta un impianto reale.",
+    "site_id": "DEMO-SITE-01",
+    "area_id": "AREA-01",
+    "resource_id": "KPI-010",
+    "status": "observed",
+    "observed_at": "2026-11-30T09:10:00Z",
+    "source_system": "ANALYTICS",
+    "measurements": {
+      "throughput": {
+        "value": 120,
+        "unit": "pallets/h"
+      },
+      "on_time_delivery": {
+        "value": 97.5,
+        "unit": "%"
+      },
+      "cycle_time": {
+        "value": 180,
+        "unit": "s"
+      }
+    },
+    "origin": {
+      "area_id": "AREA-01",
+      "location_id": "LOC-010"
+    },
+    "destination": {},
+    "related_record_ids": [],
+    "data_quality": {
+      "completeness": 1.0,
+      "validation_status": "synthetic_fixture"
+    },
+    "synthetic": true
+  }
+]
